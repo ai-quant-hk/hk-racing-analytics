@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-20 17:09 HKT",
+ "updated_at": "2026-12-20 17:31 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -4026,7 +4026,28 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "網球及乒乓球1200米讓賽 1200米 第二班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 12,
+      "winner_name": "跨境寶馬",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍12號跨境寶馬屬三甲主力（臨場排名第3、基本面參考第9、最終賠率2.5）；頭4名：12號跨境寶馬（三甲主力）、7號正本巨星（三甲主力）、5號玩笑（冷門備選）、3號興馳千里（名單外），名單馬入頭4名共3匹。累計19場：三甲主力命中11場（57.9%，基線60.9%）、3+2覆蓋11場（57.9%，基線78.7%）、冷門備選0、落飛留意0、名單外8。基本面與市場配對log loss差總和+5.6002（19場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-2.639、原始z=-2.639、修正門檻2.394、修正後p=0.0248，判定「未超出噪音（已計多重測試修正）」（z為負即基本面較差、方向同改善相反，未達+2.394改善門檻；配對差方向偏向市場，支持維持市場主導）。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計7勝對預期6.317勝（n=53）。未達修正門檻，唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 12號跨境寶馬；2: 7號正本巨星；3: 5號玩笑；4: 3號興馳千里；5: 11號晒冷；6: 1號維港智能；7: 8號綠族無限；8: 6號寶進；9: 9號小霸王；10: 2號致力之城；11: 4號扶搖勢勁；12: 10號輝煌精英",
+      "note": "冠軍12號跨境寶馬（三甲主力、臨場第3、T-3獨贏4.9、最終2.5，獨贏派25.50）勝出；頭4名依次12號跨境寶馬（三甲主力）、7號正本巨星（三甲主力）、5號玩笑（冷門備選）、3號興馳千里（名單外）；首選7號正本巨星跑第2名，top1未中。臨場版log loss 1.7943、Brier 0.8102；初步版log loss 1.8993（冠軍初步排第2）；基本面參考log loss 2.9648、冠軍排第9。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：9號小霸王（中落飛，+6.55pp）跑第9名；12號跨境寶馬（無明顯變化，+0.70pp）跑第1名；11號晒冷（無明顯變化，+0.35pp）跑第5名；強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[3, 7, 12]實際1勝對T-3預期0.451勝（n=3）；冠軍12號尾段由臨場4.9急跌至最終2.5（17:12快照5.1，尾段資金喺最後3分鐘湧入），9號小霸王由4.1升至8.2跑第9名；最終市場log loss 1.1286 對臨場版 1.7943。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項本場三項均為18/12已知1號換馬，17:12重新整理無新增；16:43三項傳聞（8號流鼻血/喘鳴、12號騎師超磅1磅、9號重新釘甲）官方頁無記載，屬未核實。無臨場更正觸發。",
+      "rank_prelim": 2,
+      "rank_live": 3,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.794311,
+      "logloss_correction": null,
+      "logloss_market": 1.794311
+     }
     },
     {
      "race_no": 11,
@@ -4123,12 +4144,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 18,
+  "races_reviewed": 19,
   "top1_hits_live": 1,
-  "winner_in_top3_live": 10,
-  "winner_in_top5_live": 10,
+  "winner_in_top3_live": 11,
+  "winner_in_top5_live": 11,
   "winner_groups": {
-   "confidence3": 10,
+   "confidence3": 11,
    "longshot2": 0,
    "watch": 0,
    "outside": 8
@@ -4137,9 +4158,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.3494,
-  "logloss_market_avg": 2.3494,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 18 reviewed races: top1 WIN -87.5%, 3+2 list WIN -30.4%, 3+2 list PLA -13.0%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.3202,
+  "logloss_market_avg": 2.3202,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 19 reviewed races: top1 WIN -88.2%, 3+2 list WIN -31.4%, 3+2 list PLA -11.5%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
