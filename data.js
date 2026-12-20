@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-20 12:51 HKT",
+ "updated_at": "2026-12-20 13:16 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -2466,7 +2466,28 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "壁球1600米讓賽 1600米 第五班",
-     "runners_count": 14
+     "runners_count": 14,
+     "review": {
+      "winner_horse_no": 10,
+      "winner_name": "勤德皆備",
+      "winner_group": "outside",
+      "winner_group_label": "名單以外",
+      "structural": "冠軍10號勤德皆備屬名單外（臨場排名第11、基本面參考第12、最終賠率26）；頭4名：10號勤德皆備（名單外）、13號神駒馬靈（名單外）、7號君達得（名單外）、6號良言一句（名單外），名單馬入頭4名共0匹。累計11場：三甲主力命中5場（45.5%，基線60.9%）、3+2覆蓋5場（45.5%，基線78.7%）、冷門備選0、落飛留意0、名單外6。基本面與市場配對log loss差總和+1.8142（11場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-1.083、修正門檻2.394、修正後p=0.6249，判定「未超出噪音（已計多重測試修正）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計5勝對預期3.556勝（n=31）。未達修正門檻，唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": false,
+      "placements": "1: 10號勤德皆備；2: 13號神駒馬靈；3: 7號君達得；4: 6號良言一句；5: 5號寫我其誰；6: 14號快樂老撾；7: 4號真叻仔；8: 9號種得好；9: 2號明亮天下；10: 3號馬上盈；11: 8號金風萬里；12: 11號發財金戈；13: 1號新力飆；14: 12號劍無情",
+      "note": "冠軍10號勤德皆備（名單外、臨場第11、T-3獨贏24.0、最終26，獨贏派264.50）勝出；頭4名依次10號勤德皆備（名單外）、13號神駒馬靈（名單外）、7號君達得（名單外）、6號良言一句（名單外）；首選11號跑第12名，top1未中。臨場版log loss 3.3851、Brier 1.0438；初步版log loss 3.0449（冠軍初步排第11）；基本面參考log loss 3.3781、冠軍排第12。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：11號發財金戈（中落飛，+2.38pp）跑第12名；2號明亮天下（中落飛，+2.33pp）跑第9名；13號神駒馬靈（無明顯變化，+0.03pp）跑第2名；強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[1, 13, 14]實際0勝對T-3預期0.344勝（n=3）；最終市場log loss 3.4628 對臨場版 3.3851。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項本場「--」，無退出/後備/換騎師/裝備變更。無臨場更正觸發。",
+      "rank_prelim": 11,
+      "rank_live": 11,
+      "rank_correction": null,
+      "rank_market": 11,
+      "logloss_live": 3.385078,
+      "logloss_correction": null,
+      "logloss_market": 3.385078
+     }
     },
     {
      "race_no": 3,
@@ -3291,7 +3312,7 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 10,
+  "races_reviewed": 11,
   "top1_hits_live": 0,
   "winner_in_top3_live": 5,
   "winner_in_top5_live": 5,
@@ -3299,15 +3320,15 @@ window.SITE_DATA = {
    "confidence3": 5,
    "longshot2": 0,
    "watch": 0,
-   "outside": 5
+   "outside": 6
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.3974,
-  "logloss_market_avg": 2.3974,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 10 reviewed races: top1 WIN -100.0%, 3+2 list WIN -37.4%, 3+2 list PLA -11.6%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.4872,
+  "logloss_market_avg": 2.4872,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 11 reviewed races: top1 WIN -100.0%, 3+2 list WIN -43.1%, 3+2 list PLA -19.6%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
