@@ -445,9 +445,7 @@
   var selMeeting = 0, selRace = 0;
   function raceBtnLabel(r) {
     var rv = r.review || {};
-    var net = rv.dividends && rv.dividends.paper ? rv.dividends.paper.net : null;
-    var netTxt = net == null ? "" : " · 紙上淨 " + (net >= 0 ? "+$" : "−$") + Math.abs(net).toFixed(2);
-    return (r.start_time_hkt ? esc(r.start_time_hkt) + " · " : "") + (rv.winner_in_list ? "包到" : "冇包到") + netTxt;
+    return (r.start_time_hkt ? esc(r.start_time_hkt) + " · " : "") + (rv.winner_in_list ? "包到" : "冇包到");
   }
   function renderReviewNav() {
     var nav = document.getElementById("review-nav");
