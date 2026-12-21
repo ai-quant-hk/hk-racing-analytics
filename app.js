@@ -401,10 +401,7 @@
   function noteRow(label, text) {
     return '<div class="note-row"><span class="note-label">' + esc(label) + '</span><p>' + hlHorses(text) + "</p></div>";
   }
-  var reviewCards = [];
-  meetingsDesc.forEach(function (m) {
-    (m.races || []).forEach(function (r) {
-      if (!r.review) return;
+  function reviewCardHtml(m, r) {
       var rv = r.review;
       var h = '<div class="card review-card"><div class="review-head"><h3>' + esc(m.date.slice(5)) + " " + esc(m.venue_zh || m.venue) + " 第 " + esc(r.race_no) + " 場</h3>" +
         '<div class="capsules"><span class="tag' + (rv.top1_hit ? " tag-hit" : "") + '">' + (rv.top1_hit ? "首選命中" : "首選未中") + "</span>" +
@@ -438,9 +435,43 @@
       if (rv.steam_note) advNotes += noteRow("落飛", rv.steam_note);
       if (rv.structural) advNotes += noteRow("結構檢視", rv.structural);
       if (advNotes) h += '<details class="adv-box"><summary>詳細分析（落飛／結構檢視，唔睇都得）</summary>' + advNotes + "</details>";
-      reviewCards.push(h + "</div>");
-    });
+      return h + "</div>";
+  }
+  // Review navigation mirrors the race-day list page (user request
+  // 2026-12-21): meeting pills -> race grid -> selected race content.
+  var reviewedMeetings = meetingsDesc.filter(function (m) {
+    return (m.races || []).some(function (r) { return r.review; });
   });
+  var selMeeting = 0, selRace = 0;
+  function raceBtnLabel(r) {
+    var rv = r.review || {};
+    var net = rv.dividends && rv.dividends.paper ? rv.dividends.paper.net : null;
+    var netTxt = net == null ? "" : " · 紙上淨 " + (net >= 0 ? "+$" : "−$") + Math.abs(net).toFixed(2);
+    return (r.start_time_hkt ? esc(r.start_time_hkt) + " · " : "") + (rv.winner_in_list ? "包到" : "冇包到") + netTxt;
+  }
+  function renderReviewNav() {
+    var nav = document.getElementById("review-nav");
+    var box = document.getElementById("review-race");
+    if (!nav || !box) return;
+    if (!reviewedMeetings.length) { nav.innerHTML = ""; box.innerHTML = "<p>未有覆盤紀錄。首個試行賽日係 12 月 16 日跑馬地，賽後逐場覆盤會喺度顯示。</p>"; return; }
+    var m = reviewedMeetings[selMeeting];
+    var races = (m.races || []).filter(function (r) { return r.review; });
+    if (selRace >= races.length) selRace = 0;
+    var pills = reviewedMeetings.map(function (mm, i) {
+      return '<button type="button" class="sort-btn' + (i === selMeeting ? " active" : "") + '" data-meet="' + i + '">' + esc(mm.date.slice(5)) + " " + esc(mm.venue_zh || mm.venue) + "</button>";
+    }).join("");
+    var grid = races.map(function (r, i) {
+      return '<button type="button" class="race-btn' + (i === selRace ? " active" : "") + '" data-race="' + i + '">R' + esc(r.race_no) + '<span class="race-meta">' + raceBtnLabel(r) + "</span></button>";
+    }).join("");
+    nav.innerHTML = '<h3 class="review-meet-title">' + esc(m.date) + " " + esc(m.venue_zh || m.venue) + '</h3><div class="sort-btns">' + pills + '</div><div class="race-grid">' + grid + "</div>";
+    box.innerHTML = reviewCardHtml(m, races[selRace]);
+    nav.querySelectorAll(".sort-btn").forEach(function (b) {
+      b.addEventListener("click", function () { selMeeting = +b.dataset.meet; selRace = 0; renderReviewNav(); });
+    });
+    nav.querySelectorAll(".race-btn").forEach(function (b) {
+      b.addEventListener("click", function () { selRace = +b.dataset.race; renderReviewNav(); });
+    });
+  }
   var meetingSummaries = meetingsDesc.filter(function (m) {
     var hasReview = (m.races || []).some(function (r) { return r.review; });
     return hasReview && (m.summary || m.structural_conclusion);
@@ -452,13 +483,13 @@
   }).join("");
   document.getElementById("review-content").innerHTML =
     plainGuideHtml() +
-    '<div class="card"><h2>逐場覆盤</h2>' +
-    (reviewCards.length ? "" : "<p>未有覆盤紀錄。首個試行賽日係 12 月 16 日跑馬地，賽後逐場覆盤會喺度顯示。</p>") + "</div>" +
-    reviewCards.join("") +
+    '<div class="card"><h2>逐場覆盤</h2><p class="muted">揀比賽日，再揀場次，下面即刻顯示嗰場覆盤。</p><div id="review-nav"></div></div>' +
+    '<div id="review-race"></div>' +
     '<div class="card"><h2>成績點睇</h2>' + cumulativeHtml() + "</div>" +
     '<div class="card"><h2>一路留意緊咩</h2>' + watchHtml() + "</div>" +
     '<div class="card"><h2>要唔要改方法</h2>' + structuralHtml() + "</div>" +
     glossaryHtml() + meetingSummaries;
+  renderReviewNav();
 
   // ---------- Backtest ----------
   function compareBar(label, marketVal, v1Val, unit) {
