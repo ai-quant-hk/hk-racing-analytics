@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate data.js for the public HK Racing Analytics site from the ledger.
 
-Source of truth: ~/workspace/goals/goal-5/hidden_files/ledger_hkjc.json
+Source of truth: the HKJC racing ledger in the local workspace.
 Output: data.js beside this script (window.SITE_DATA = {...}).
 Run after every prelim / live / review update, then push the snapshot.
 
