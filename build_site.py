@@ -17,6 +17,7 @@ Public-output rules (2026-12-15 hardening):
 - Weekday and course are rendered in Chinese for the public audience.
 """
 import json
+import sys
 from datetime import datetime, timezone, timedelta, date
 from pathlib import Path
 
@@ -429,8 +430,8 @@ def main():
         "framework_version": ledger.get("approved_version", "hkjc-racing-v1.2"),
         "honesty": pack["honesty"],
         "next_meeting": public_next_meeting(ledger.get("next_meeting"), pack.get("next_meeting")),
-        "calibration": json.loads(Path("/home/hatch/workspace/goals/goal-5/hidden_files/calibration_hkjc.json").read_text(encoding="utf-8")) if Path("/home/hatch/workspace/goals/goal-5/hidden_files/calibration_hkjc.json").exists() else {},
-        "walkforward": json.loads(Path("/home/hatch/workspace/goals/goal-5/hidden_files/walkforward_hkjc.json").read_text(encoding="utf-8")) if Path("/home/hatch/workspace/goals/goal-5/hidden_files/walkforward_hkjc.json").exists() else {},
+        "calibration": json.loads((Path.home() / "workspace/goals/goal-5/hidden_files/calibration_hkjc.json").read_text(encoding="utf-8")) if (Path.home() / "workspace/goals/goal-5/hidden_files/calibration_hkjc.json").exists() else {},
+        "walkforward": json.loads((Path.home() / "workspace/goals/goal-5/hidden_files/walkforward_hkjc.json").read_text(encoding="utf-8")) if (Path.home() / "workspace/goals/goal-5/hidden_files/walkforward_hkjc.json").exists() else {},
         "meetings": meetings,
         "cumulative": {
             "races_reviewed": reviewed,
@@ -495,11 +496,16 @@ def main():
         ],
     }
 
+    payload = "window.SITE_DATA = " + json.dumps(data, ensure_ascii=False, indent=1).replace("信心三寶", "三甲主力").replace("爆冷兩隻", "冷門備選") + ";\n"
+    # Standing regression gate (2026-12-21): fast tests must pass against
+    # the exact payload before data.js is written; fail loudly otherwise.
+    sys.path.insert(0, str(Path.home() / "workspace/quant_tests"))
+    import run_tests as _qt
+    _ok, _failures = _qt.gate("racing", json.loads(payload[len("window.SITE_DATA = "):-2]))
+    if not _ok:
+        raise SystemExit("quant_tests gate FAILED (racing): " + "; ".join(_failures))
     out = HERE / "data.js"
-    out.write_text(
-        "window.SITE_DATA = " + json.dumps(data, ensure_ascii=False, indent=1).replace("信心三寶", "三甲主力").replace("爆冷兩隻", "冷門備選") + ";\n",
-        encoding="utf-8",
-    )
+    out.write_text(payload, encoding="utf-8")
     print(f"data.js written at {now}; races_reviewed={reviewed}; meetings={len(meetings)}")
 
 
