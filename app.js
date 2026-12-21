@@ -480,8 +480,7 @@
       (m.structural_conclusion ? '<details class="adv-box"><summary>結構檢視（原文）</summary>' + noteRow("結構檢視", m.structural_conclusion) + "</details>" : "") + "</div>";
   }).join("");
   document.getElementById("review-content").innerHTML =
-    plainGuideHtml() +
-    '<div class="card"><h2>逐場覆盤</h2><p class="muted">揀比賽日，再揀場次，下面即刻顯示嗰場覆盤。</p><div id="review-nav"></div></div>' +
+    '<div class="card"><h2>逐場覆盤</h2><p class="muted">揀比賽日，再揀場次，下面即刻顯示嗰場覆盤。名單點睇（30 秒睇明）喺總覽頁。</p><div id="review-nav"></div></div>' +
     '<div id="review-race"></div>' +
     '<div class="card"><h2>成績點睇</h2>' + cumulativeHtml() + "</div>" +
     '<div class="card"><h2>一路留意緊咩</h2>' + watchHtml() + "</div>" +
