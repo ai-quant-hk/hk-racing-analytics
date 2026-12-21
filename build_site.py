@@ -248,6 +248,83 @@ def winner_group_of(review, cards):
     return "outside"
 
 
+def dividends_block(review, cards):
+    """Per-race dividend display data (user-approved 2026-12-21, plan C).
+
+    Layer 1: official WIN/PLA dividends for list horses (3+2) that placed.
+    Layer 2: official QIN/QPL dividends when list horses combine.
+    Layer 3: paper summary, $10 WIN + $10 PLA on every list horse,
+    computed from the same official dividends (combos excluded so the
+   口徑 matches the cumulative paper WIN/PLA ROI).
+    All figures come from the ledger's recorded official dividends;
+    nothing is derived from odds.
+    """
+    result = review.get("result") or {}
+    divs = result.get("dividends_hkd_per10") or {}
+    placings = result.get("placings") or []
+    if not divs or not placings:
+        return None
+    live = next((c for c in reversed(cards) if c.get("stage") == "live_correction"), None) \
+        or next((c for c in reversed(cards) if c.get("stage") == "live"), None) \
+        or next((c for c in reversed(cards) if c.get("stage") == "prelim"), None)
+    if not live:
+        return None
+    picks = [p for p in live.get("picks", []) if (p.get("rank") or 99) <= 5]
+    if not picks:
+        return None
+    pos_of = {int(no): i + 1 for i, no in enumerate(placings)}
+    name_of = {int(p["horse_no"]): p.get("horse_name") or "" for p in picks}
+    win_div = {int(k): v for k, v in (divs.get("WIN") or {}).items()}
+    pla_div = {int(k): v for k, v in (divs.get("PLA") or {}).items()}
+    per_horse = []
+    for p in sorted(picks, key=lambda x: x.get("rank") or 99):
+        no = int(p["horse_no"])
+        entry = {
+            "horse_no": no,
+            "horse_name": name_of.get(no, ""),
+            "rank": p.get("rank"),
+            "pos": pos_of.get(no),
+            "win_div": win_div.get(no),
+            "pla_div": pla_div.get(no),
+        }
+        per_horse.append(entry)
+    list_nos = [int(p["horse_no"]) for p in picks]
+    top3 = [int(x) for x in placings[:3]]
+    combos = []
+    qin = divs.get("QIN") or {}
+    if len(placings) >= 2:
+        pair = sorted([int(placings[0]), int(placings[1])])
+        if pair[0] in list_nos and pair[1] in list_nos:
+            key = f"{pair[0]},{pair[1]}"
+            if key in qin:
+                combos.append({"type": "QIN", "horses": pair,
+                               "names": [name_of.get(pair[0], ""), name_of.get(pair[1], "")],
+                               "div": qin[key]})
+    qpl = divs.get("QPL") or {}
+    for i in range(len(top3)):
+        for j in range(i + 1, len(top3)):
+            pair = sorted([top3[i], top3[j]])
+            if pair[0] in list_nos and pair[1] in list_nos:
+                key = f"{pair[0]},{pair[1]}"
+                if key in qpl:
+                    combos.append({"type": "QPL", "horses": pair,
+                                   "names": [name_of.get(pair[0], ""), name_of.get(pair[1], "")],
+                                   "div": qpl[key]})
+    n = len(picks)
+    win_payout = sum(win_div.get(no, 0) for no in list_nos)
+    pla_payout = sum(pla_div.get(no, 0) for no in list_nos)
+    paper = {
+        "stake_win": 10 * n,
+        "stake_pla": 10 * n,
+        "payout_win": round(win_payout, 1),
+        "payout_pla": round(pla_payout, 1),
+        "payout_total": round(win_payout + pla_payout, 1),
+        "net": round(win_payout + pla_payout - 20 * n, 1),
+    }
+    return {"per_horse": per_horse, "combos": combos, "paper": paper,
+            "combo_data_missing": not qin and not qpl}
+
+
 def public_meetings(meetings):
     out = []
     groups = {"confidence3": 0, "longshot2": 0, "watch": 0, "outside": 0}
@@ -303,6 +380,7 @@ def public_meetings(meetings):
                     "logloss_live": review.get("logloss_live"),
                     "logloss_correction": review.get("logloss_correction"),
                     "logloss_market": review.get("logloss_market"),
+                    "dividends": dividends_block(review, cards),
                 }
             races.append(race)
         entry = {

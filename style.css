@@ -133,6 +133,11 @@ a { color: var(--accent-2); }
 .list-result { margin: .45rem 0 .2rem; font-weight: 600; }
 .list-result .horse-badge { vertical-align: middle; margin-right: .25rem; }
 .list-result.list-miss { color: var(--muted); font-weight: 500; }
+.div-box { margin: .55rem 0 .2rem; padding: .55rem .7rem; border: 1px solid var(--border, #ddd); border-radius: .5rem; }
+.div-title { margin: 0 0 .3rem; font-weight: 700; }
+.div-line { margin: .2rem 0; }
+.div-line .horse-badge { vertical-align: middle; margin-right: .25rem; }
+.div-paper { margin: .35rem 0 0; color: var(--muted); font-size: .92em; }
 
 /* Plain-language parity: guide, group bars, glossary, folded advanced numbers */
 .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .7rem; margin-top: .6rem; }

@@ -73,6 +73,7 @@
       ["覆盤", "賽後逐場檢討：冠軍屬邊組、判斷啱唔啱，累積落嚟睇方法要唔要改。"],
       ["結構檢視（要唔要改方法）", "賽後檢查成個方法有冇出問題、要唔要改方向；要改都要有足夠證據同經批准。"],
       ["紙上回報", "假設跟名單買會賺蝕幾多，純粹記錄，唔係真係落咗注。"],
+      ["名單馬派彩", "覆盤每場顯示名單馬入三甲嘅官方派彩（每 $10）：跑第一有獨贏同位置派彩，第二、三有位置派彩；名單馬互搭中連贏／位置Q亦會顯示。紙上假設係假設每匹名單馬買 $10 獨贏＋$10 位置計返派幾多，唔計組合，純記錄。"],
       ["準確度分數（log loss）", "量度預測準唔準嘅分數，越低越好，好似考試扣分咁。唔明可以唔睇，唔影響睇名單。"],
       ["回測", "用過去嘅真實賽果重跑方法，睇佢以前表現點，唔保證將來。"],
       ["pp（百分點）", "百分比嘅差，例如由 10% 升到 12%，即係 +2pp。"]
@@ -370,6 +371,33 @@
     }).join("、");
     return '<p class="list-result">名單成績：入頭四名 ' + placed.length + " 匹 — " + items + "。</p>";
   }
+  function dividendsHtml(dv) {
+    if (!dv) return "";
+    var posNames = { 1: "冠軍", 2: "亞軍", 3: "季軍" };
+    var placed = (dv.per_horse || []).filter(function (x) { return x.win_div != null || x.pla_div != null; });
+    var h = '<div class="div-box"><p class="div-title">名單馬派彩（官方派彩，每 $10）</p>';
+    if (!placed.length) {
+      h += '<p class="div-line">名單馬冇入三甲，冇派彩。</p>';
+    } else {
+      h += placed.map(function (x) {
+        var parts = [];
+        if (x.win_div != null) parts.push("獨贏派 $" + x.win_div.toFixed(2));
+        if (x.pla_div != null) parts.push("位置派 $" + x.pla_div.toFixed(2));
+        return '<p class="div-line">' + badge(x.horse_no) + '<span class="horse-hl hl-' + (x.rank <= 3 ? "main" : "cold") + '">' + esc(x.horse_name) + "</span> " +
+          (posNames[x.pos] || "第" + x.pos) + "（" + pickGroupLabel(x.rank) + "）— " + parts.join("、") + "</p>";
+      }).join("");
+    }
+    (dv.combos || []).forEach(function (c) {
+      h += '<p class="div-line">組合派彩：' + (c.type === "QIN" ? "連贏" : "位置Q") + " " + badge(c.horses[0]) + esc(c.names[0]) + "＋" + badge(c.horses[1]) + esc(c.names[1]) + " 派 $" + c.div.toFixed(2) + "</p>";
+    });
+    if (dv.paper) {
+      var p = dv.paper;
+      h += '<p class="div-paper">紙上假設（每匹名單馬 $10 獨贏＋$10 位置，唔計組合）：投入 $' + (p.stake_win + p.stake_pla) +
+        "，派彩 $" + p.payout_total.toFixed(2) + "（獨贏 $" + p.payout_win.toFixed(2) + "＋位置 $" + p.payout_pla.toFixed(2) + "），淨 " +
+        (p.net >= 0 ? "+$" : "−$") + Math.abs(p.net).toFixed(2) + "。</p>";
+    }
+    return h + "</div>";
+  }
   function noteRow(label, text) {
     return '<div class="note-row"><span class="note-label">' + esc(label) + '</span><p>' + hlHorses(text) + "</p></div>";
   }
@@ -392,6 +420,7 @@
       var pickRankByNo = {};
       if (liveCards.length) (liveCards[liveCards.length - 1].picks || []).forEach(function (p) { pickRankByNo[p.horse_no] = p.rank; });
       if (rv.placements) h += placementsHtml(rv.placements, pickRankByNo) + listResultHtml(rv.placements, pickRankByNo);
+      h += dividendsHtml(rv.dividends);
       var tiles = [];
       if (rv.rank_live != null) tiles.push(["冠軍臨場排名", "第 " + rv.rank_live]);
       if (rv.rank_prelim != null) tiles.push(["冠軍初步排名", "第 " + rv.rank_prelim]);

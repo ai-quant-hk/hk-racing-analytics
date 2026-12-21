@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-20 18:13 HKT",
+ "updated_at": "2026-12-21 09:24 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -9,9 +9,46 @@ window.SITE_DATA = {
   "weekday": "星期三",
   "venue": "HV",
   "venue_zh": "跑馬地",
-  "course": "",
+  "course": "C+3 賽道（向後移欄）",
   "status": "awaiting_preliminary",
-  "races": []
+  "races": [
+   {
+    "race_no": 1,
+    "start_time_hkt": "18:40"
+   },
+   {
+    "race_no": 2,
+    "start_time_hkt": "19:10"
+   },
+   {
+    "race_no": 3,
+    "start_time_hkt": "19:40"
+   },
+   {
+    "race_no": 4,
+    "start_time_hkt": "20:10"
+   },
+   {
+    "race_no": 5,
+    "start_time_hkt": "20:40"
+   },
+   {
+    "race_no": 6,
+    "start_time_hkt": "21:10"
+   },
+   {
+    "race_no": 7,
+    "start_time_hkt": "21:45"
+   },
+   {
+    "race_no": 8,
+    "start_time_hkt": "22:15"
+   },
+   {
+    "race_no": 9,
+    "start_time_hkt": "22:50"
+   }
+  ]
  },
  "calibration": {
   "backtest": {
@@ -481,7 +518,74 @@ window.SITE_DATA = {
       "rank_market": 2,
       "logloss_live": 2.018617,
       "logloss_correction": null,
-      "logloss_market": 2.018617
+      "logloss_market": 2.018617,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "北極之錶",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "幸運同行",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 49.0,
+         "pla_div": 18.0
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "競駿勇士",
+         "rank": 3,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 25.5
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "連連好運",
+         "rank": 4,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "架勢奇爸",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          12
+         ],
+         "names": [
+          "競駿勇士",
+          "幸運同行"
+         ],
+         "div": 74.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 49.0,
+        "payout_pla": 43.5,
+        "payout_total": 92.5,
+        "net": -7.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -676,7 +780,61 @@ window.SITE_DATA = {
       "rank_market": 8,
       "logloss_live": 2.844437,
       "logloss_correction": null,
-      "logloss_market": 2.844437
+      "logloss_market": 2.844437,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 9,
+         "horse_name": "飈誌",
+         "rank": 1,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "佳佳友",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 25.0
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "辣得金",
+         "rank": 3,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "洛河",
+         "rank": 4,
+         "pos": 6,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "陸小鳳",
+         "rank": 5,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 25.0,
+        "payout_total": 25.0,
+        "net": -75.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -871,7 +1029,74 @@ window.SITE_DATA = {
       "rank_market": 6,
       "logloss_live": 2.420941,
       "logloss_correction": null,
-      "logloss_market": 2.420941
+      "logloss_market": 2.420941,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 4,
+         "horse_name": "靖哥哥",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 14.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "歷勝",
+         "rank": 2,
+         "pos": 6,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "紅悅舍",
+         "rank": 3,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "可靠大師",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "星火燎原",
+         "rank": 5,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 34.5
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          4
+         ],
+         "names": [
+          "星火燎原",
+          "靖哥哥"
+         ],
+         "div": 71.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 49.0,
+        "payout_total": 49.0,
+        "net": -51.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -1066,7 +1291,61 @@ window.SITE_DATA = {
       "rank_market": 10,
       "logloss_live": 3.156699,
       "logloss_correction": null,
-      "logloss_market": 3.156699
+      "logloss_market": 3.156699,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 4,
+         "horse_name": "家樂寶駒",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 18.5
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "先到先得",
+         "rank": 2,
+         "pos": 8,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "瑞祺威楓",
+         "rank": 3,
+         "pos": 6,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "八仟財陞",
+         "rank": 4,
+         "pos": 11,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "竣誠駒",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 18.5,
+        "payout_total": 18.5,
+        "net": -81.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -1261,7 +1540,74 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 2.107644,
       "logloss_correction": null,
-      "logloss_market": 2.107644
+      "logloss_market": 2.107644,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 7,
+         "horse_name": "天天更好",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "銳不可當",
+         "rank": 2,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "黃金大亨",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 61.0,
+         "pla_div": 21.5
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "擅搏",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "日馳千里",
+         "rank": 5,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 20.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          2
+         ],
+         "names": [
+          "日馳千里",
+          "黃金大亨"
+         ],
+         "div": 55.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 61.0,
+        "payout_pla": 41.5,
+        "payout_total": 102.5,
+        "net": 2.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -1456,7 +1802,61 @@ window.SITE_DATA = {
       "rank_market": 6,
       "logloss_live": 2.768103,
       "logloss_correction": null,
-      "logloss_market": 2.768103
+      "logloss_market": 2.768103,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 10,
+         "horse_name": "康昌之星",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "龍文瑞安",
+         "rank": 2,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "大文豪",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "星願無限",
+         "rank": 4,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 26.0
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "紅海勁",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 26.0,
+        "payout_total": 26.0,
+        "net": -74.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -1651,7 +2051,110 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 1.876187,
       "logloss_correction": null,
-      "logloss_market": 1.876187
+      "logloss_market": 1.876187,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 11,
+         "horse_name": "飛躍成就",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "閃電奇駿",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 12.5
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "天福",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 73.0,
+         "pla_div": 24.0
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "合夥飛馳",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 38.5
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "沐風凜凜",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          7
+         ],
+         "names": [
+          "閃電奇駿",
+          "天福"
+         ],
+         "div": 97.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          7
+         ],
+         "names": [
+          "閃電奇駿",
+          "天福"
+         ],
+         "div": 41.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          7
+         ],
+         "names": [
+          "合夥飛馳",
+          "天福"
+         ],
+         "div": 179.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          2
+         ],
+         "names": [
+          "閃電奇駿",
+          "合夥飛馳"
+         ],
+         "div": 79.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 73.0,
+        "payout_pla": 75.0,
+        "payout_total": 148.0,
+        "net": 48.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -1846,7 +2349,74 @@ window.SITE_DATA = {
       "rank_market": 6,
       "logloss_live": 2.603731,
       "logloss_correction": null,
-      "logloss_market": 2.603731
+      "logloss_market": 2.603731,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "開心老闆",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 12.0
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "志滿同行",
+         "rank": 2,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "天時威威",
+         "rank": 3,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "健康波",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 26.0
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "競駿飛翔",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          10
+         ],
+         "names": [
+          "開心老闆",
+          "健康波"
+         ],
+         "div": 45.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 38.0,
+        "payout_total": 38.0,
+        "net": -62.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -2041,7 +2611,110 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 1.927139,
       "logloss_correction": null,
-      "logloss_market": 1.927139
+      "logloss_market": 1.927139,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 7,
+         "horse_name": "飛馬座",
+         "rank": 1,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "紅逸舍",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 28.5
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "福進",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 51.5,
+         "pla_div": 19.5
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "佐治傳奇",
+         "rank": 4,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 15.5
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "江江彩彩",
+         "rank": 5,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          2,
+          8
+         ],
+         "names": [
+          "福進",
+          "佐治傳奇"
+         ],
+         "div": 103.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          8
+         ],
+         "names": [
+          "福進",
+          "佐治傳奇"
+         ],
+         "div": 42.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          2
+         ],
+         "names": [
+          "紅逸舍",
+          "福進"
+         ],
+         "div": 84.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          8
+         ],
+         "names": [
+          "紅逸舍",
+          "佐治傳奇"
+         ],
+         "div": 72.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 51.5,
+        "payout_pla": 63.5,
+        "payout_total": 115.0,
+        "net": 15.0
+       },
+       "combo_data_missing": false
+      }
      }
     }
    ],
@@ -2244,7 +2917,110 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 2.250534,
       "logloss_correction": null,
-      "logloss_market": 2.250534
+      "logloss_market": 2.250534,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 6,
+         "horse_name": "逍遙",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 11.0
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "星系之錶",
+         "rank": 2,
+         "pos": 13,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "精算無雙",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 78.5,
+         "pla_div": 17.5
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "量子猴王",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 33.5
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "億寶貝高",
+         "rank": 5,
+         "pos": 8,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          6
+         ],
+         "names": [
+          "精算無雙",
+          "逍遙"
+         ],
+         "div": 43.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          6
+         ],
+         "names": [
+          "精算無雙",
+          "逍遙"
+         ],
+         "div": 21.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          11
+         ],
+         "names": [
+          "精算無雙",
+          "量子猴王"
+         ],
+         "div": 132.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          6,
+          11
+         ],
+         "names": [
+          "逍遙",
+          "量子猴王"
+         ],
+         "div": 57.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 78.5,
+        "payout_pla": 62.0,
+        "payout_total": 140.5,
+        "net": 40.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -2439,7 +3215,61 @@ window.SITE_DATA = {
       "rank_market": 11,
       "logloss_live": 3.385078,
       "logloss_correction": null,
-      "logloss_market": 3.385078
+      "logloss_market": 3.385078,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 11,
+         "horse_name": "發財金戈",
+         "rank": 1,
+         "pos": 12,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "新力飆",
+         "rank": 2,
+         "pos": 13,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "明亮天下",
+         "rank": 3,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "快樂老撾",
+         "rank": 4,
+         "pos": 6,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "真叻仔",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 0,
+        "payout_total": 0,
+        "net": -100
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -2634,7 +3464,86 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 2.227524,
       "logloss_correction": null,
-      "logloss_market": 2.227524
+      "logloss_market": 2.227524,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "好好運",
+         "rank": 1,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 13,
+         "horse_name": "以戰高鋒",
+         "rank": 2,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "飛來霸",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 72.5,
+         "pla_div": 22.0
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "常嚐發財",
+         "rank": 4,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 16.5
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "智仁勇",
+         "rank": 5,
+         "pos": 11,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          4,
+          14
+         ],
+         "names": [
+          "常嚐發財",
+          "飛來霸"
+         ],
+         "div": 130.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          4,
+          14
+         ],
+         "names": [
+          "常嚐發財",
+          "飛來霸"
+         ],
+         "div": 46.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 72.5,
+        "payout_pla": 38.5,
+        "payout_total": 111.0,
+        "net": 11.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -2829,7 +3738,61 @@ window.SITE_DATA = {
       "rank_market": 9,
       "logloss_live": 2.608323,
       "logloss_correction": null,
-      "logloss_market": 2.608323
+      "logloss_market": 2.608323,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 11,
+         "horse_name": "猛將兄",
+         "rank": 1,
+         "pos": 11,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "勝在當下",
+         "rank": 2,
+         "pos": 10,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "大浪園田",
+         "rank": 3,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 21.0
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "源好運",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "龍之尊",
+         "rank": 5,
+         "pos": 12,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 21.0,
+        "payout_total": 21.0,
+        "net": -79.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3024,7 +3987,110 @@ window.SITE_DATA = {
       "rank_market": 2,
       "logloss_live": 1.663002,
       "logloss_correction": null,
-      "logloss_market": 1.663002
+      "logloss_market": 1.663002,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 6,
+         "horse_name": "正本善心",
+         "rank": 1,
+         "pos": 11,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "肯佩斯",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 58.5,
+         "pla_div": 18.0
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "錶之極光",
+         "rank": 3,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "嘉應勇將",
+         "rank": 4,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 43.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "超寫意",
+         "rank": 5,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 36.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          3,
+          5
+         ],
+         "names": [
+          "肯佩斯",
+          "嘉應勇將"
+         ],
+         "div": 416.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          5
+         ],
+         "names": [
+          "肯佩斯",
+          "嘉應勇將"
+         ],
+         "div": 122.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          3
+         ],
+         "names": [
+          "超寫意",
+          "肯佩斯"
+         ],
+         "div": 90.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          5
+         ],
+         "names": [
+          "超寫意",
+          "嘉應勇將"
+         ],
+         "div": 236.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 58.5,
+        "payout_pla": 97.0,
+        "payout_total": 155.5,
+        "net": 55.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3219,7 +4285,110 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 2.163067,
       "logloss_correction": null,
-      "logloss_market": 2.163067
+      "logloss_market": 2.163067,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 3,
+         "horse_name": "錶之光速",
+         "rank": 1,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "鬥破蒼穹",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 23.5
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "飛馬精英",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 97.0,
+         "pla_div": 26.0
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "成就非凡",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 17.0
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "精益大將",
+         "rank": 5,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          7,
+          11
+         ],
+         "names": [
+          "鬥破蒼穹",
+          "飛馬精英"
+         ],
+         "div": 319.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          11
+         ],
+         "names": [
+          "鬥破蒼穹",
+          "飛馬精英"
+         ],
+         "div": 97.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          10,
+          11
+         ],
+         "names": [
+          "成就非凡",
+          "飛馬精英"
+         ],
+         "div": 70.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          10
+         ],
+         "names": [
+          "鬥破蒼穹",
+          "成就非凡"
+         ],
+         "div": 61.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 97.0,
+        "payout_pla": 66.5,
+        "payout_total": 163.5,
+        "net": 63.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3414,7 +4583,74 @@ window.SITE_DATA = {
       "rank_market": 9,
       "logloss_live": 3.374624,
       "logloss_correction": null,
-      "logloss_market": 3.374624
+      "logloss_market": 3.374624,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "紫荊飛躍",
+         "rank": 1,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 15.0
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "華麗再贏",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 19.0
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "澄心知遇",
+         "rank": 3,
+         "pos": 10,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "騰達勇士",
+         "rank": 4,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "領駿先鋒",
+         "rank": 5,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          6
+         ],
+         "names": [
+          "紫荊飛躍",
+          "華麗再贏"
+         ],
+         "div": 38.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 34.0,
+        "payout_total": 34.0,
+        "net": -66.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3609,7 +4845,86 @@ window.SITE_DATA = {
       "rank_market": 1,
       "logloss_live": 1.307531,
       "logloss_correction": null,
-      "logloss_market": 1.307531
+      "logloss_market": 1.307531,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 3,
+         "horse_name": "一世美麗",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 22.5,
+         "pla_div": 13.5
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "星辰千帥",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 38.5
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "空中霸王",
+         "rank": 3,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "皮具英雄",
+         "rank": 4,
+         "pos": 8,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "閃電小子",
+         "rank": 5,
+         "pos": 10,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          3,
+          5
+         ],
+         "names": [
+          "一世美麗",
+          "星辰千帥"
+         ],
+         "div": 145.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          5
+         ],
+         "names": [
+          "一世美麗",
+          "星辰千帥"
+         ],
+         "div": 55.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 22.5,
+        "payout_pla": 52.0,
+        "payout_total": 74.5,
+        "net": -25.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3804,7 +5119,74 @@ window.SITE_DATA = {
       "rank_market": 3,
       "logloss_live": 1.586229,
       "logloss_correction": null,
-      "logloss_market": 1.586229
+      "logloss_market": 1.586229,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 12,
+         "horse_name": "手機錶能",
+         "rank": 1,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "香港心",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 62.5,
+         "pla_div": 18.5
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "競駿戰神",
+         "rank": 3,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 13.5
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "絲王之王",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "同心同樂",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          5
+         ],
+         "names": [
+          "競駿戰神",
+          "香港心"
+         ],
+         "div": 40.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 62.5,
+        "payout_pla": 32.0,
+        "payout_total": 94.5,
+        "net": -5.5
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -3999,7 +5381,110 @@ window.SITE_DATA = {
       "rank_market": 1,
       "logloss_live": 1.794311,
       "logloss_correction": null,
-      "logloss_market": 1.794311
+      "logloss_market": 1.794311,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 7,
+         "horse_name": "正本巨星",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 11.5
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "小霸王",
+         "rank": 2,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "跨境寶馬",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 25.5,
+         "pla_div": 13.0
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "致力之城",
+         "rank": 4,
+         "pos": 10,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "玩笑",
+         "rank": 5,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 33.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          7,
+          12
+         ],
+         "names": [
+          "正本巨星",
+          "跨境寶馬"
+         ],
+         "div": 36.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          12
+         ],
+         "names": [
+          "正本巨星",
+          "跨境寶馬"
+         ],
+         "div": 20.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          12
+         ],
+         "names": [
+          "玩笑",
+          "跨境寶馬"
+         ],
+         "div": 64.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          7
+         ],
+         "names": [
+          "玩笑",
+          "正本巨星"
+         ],
+         "div": 67.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 25.5,
+        "payout_pla": 57.5,
+        "payout_total": 83.0,
+        "net": -17.0
+       },
+       "combo_data_missing": false
+      }
      }
     },
     {
@@ -4194,7 +5679,110 @@ window.SITE_DATA = {
       "rank_market": 2,
       "logloss_live": 1.886853,
       "logloss_correction": null,
-      "logloss_market": 1.886853
+      "logloss_market": 1.886853,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 5,
+         "horse_name": "嵐臣",
+         "rank": 1,
+         "pos": 13,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "堅先生",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 50.5,
+         "pla_div": 19.5
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "香港仔",
+         "rank": 3,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 32.0
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "千帆駒",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "安都",
+         "rank": 5,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 35.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          3,
+          8
+         ],
+         "names": [
+          "堅先生",
+          "安都"
+         ],
+         "div": 346.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          8
+         ],
+         "names": [
+          "堅先生",
+          "安都"
+         ],
+         "div": 113.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          14
+         ],
+         "names": [
+          "堅先生",
+          "香港仔"
+         ],
+         "div": 91.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          8,
+          14
+         ],
+         "names": [
+          "安都",
+          "香港仔"
+         ],
+         "div": 208.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 50.5,
+        "payout_pla": 86.5,
+        "payout_total": 137.0,
+        "net": 37.0
+       },
+       "combo_data_missing": false
+      }
      }
     }
    ],
