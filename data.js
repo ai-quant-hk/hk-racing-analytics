@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 22:08 HKT",
+ "updated_at": "2026-12-23 22:34 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 27,
-   "picks": 135,
+   "races_reviewed": 28,
+   "picks": 140,
    "bins": [
     {
      "lo": 0.0,
@@ -177,11 +177,11 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 54,
+     "n": 57,
      "pred_pct": 9.5,
-     "actual_pct": 7.4,
-     "ci95_pp": 7.3,
-     "wins": 4
+     "actual_pct": 8.8,
+     "ci95_pp": 7.6,
+     "wins": 5
     },
     {
      "lo": 0.12,
@@ -204,10 +204,10 @@ window.SITE_DATA = {
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 12,
-     "pred_pct": 25.8,
-     "actual_pct": 25.0,
-     "ci95_pp": 22.2,
+     "n": 14,
+     "pred_pct": 25.9,
+     "actual_pct": 21.4,
+     "ci95_pp": 20.0,
      "wins": 3
     },
     {
@@ -7897,7 +7897,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "土星讓賽 1200米 第三班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 9,
+      "winner_name": "假面勇士",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "平頭冠軍：9號假面勇士屬三甲主力（臨場排名第3、基本面參考第3、最終賠率9.4）同1號驕陽雄心屬冷門備選（臨場排名第5、基本面參考第1、最終賠率5.1）；頭4名：1號驕陽雄心（冷門備選）、9號假面勇士（三甲主力）、2號粵港資駒（三甲主力）、4號利高八斗（三甲主力），名單馬包辦頭4名（首3個名次3匹全入名單）。平頭處理：累計冠軍組別按最佳組別計三甲主力+1（冷門備選同場亦贏，另行披露，唔雙計場數）；log loss/Brier按兩匹平頭冠軍平均；尾段落飛實際勝場平頭各計0.5。累計28場：三甲主力命中18場（64.3%，基線60.9%）、3+2覆蓋19場（67.9%，基線78.7%）、冷門備選1、落飛留意0、名單外9。基本面與市場配對log loss差總和+7.6760（28場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.114、原始z=-3.114、修正門檻2.394、修正後p=0.0055，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8.5勝對預期8.450勝（n=74）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 1號驕陽雄心；1: 9號假面勇士；3: 2號粵港資駒；4: 4號利高八斗",
+      "note": "平頭冠軍9號假面勇士（三甲主力、臨場第3、T-3獨贏8.1、最終9.4，獨贏派47.00）同1號驕陽雄心（冷門備選、臨場第5、T-3獨贏10、最終5.1，獨贏派25.50；平頭派彩減半）；第3名2號粵港資駒（三甲主力）、第4名4號利高八斗（首選）跑第4，top1未中；名單馬包辦頭4名。臨場版log loss 2.3989、Brier 0.9911（平頭兩匹平均）；初步版log loss 2.3786（9號初步排第4、1號排第6）；基本面參考log loss 1.7175（1號排第1、9號排第3）。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口22:15開跑關閉）。賽果經雙源核實門檻先入帳：22:17雙源未公佈、22:27 bet.hkjc.com已公佈而localresults仍標預計派彩，兩輪擋住；22:32重讀雙源齊全、預計標示消失、派彩一致先通過。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：4號利高八斗（中落飛，+5.80pp）跑第4；2號粵港資駒（中落飛，+2.91pp）跑第3；3號武明（輕微受注，+0.83pp）跑第5名或以後（官方未列名次）。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[1]實際0.5勝對T-3預期0.082勝（n=1，平頭各計0.5）；1號尾段由臨場10至最終5.1、9號由8.1至9.4；最終市場log loss 2.1301 對臨場版 2.3989。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第8/9場全部「--」（22:32核實第9場），無退出/後備補上/換騎師/配備更改。",
+      "rank_prelim": 4,
+      "rank_live": 3,
+      "rank_correction": null,
+      "rank_market": 3,
+      "logloss_live": 2.398926,
+      "logloss_correction": null,
+      "logloss_market": 2.398926,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 4,
+         "horse_name": "利高八斗",
+         "rank": 1,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "粵港資駒",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 13.0
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "假面勇士",
+         "rank": 3,
+         "pos": 2,
+         "win_div": 47.0,
+         "pla_div": 24.5
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "武明",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "驕陽雄心",
+         "rank": 5,
+         "pos": 1,
+         "win_div": 25.5,
+         "pla_div": 18.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          9
+         ],
+         "names": [
+          "驕陽雄心",
+          "假面勇士"
+         ],
+         "div": 256.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          9
+         ],
+         "names": [
+          "驕陽雄心",
+          "假面勇士"
+         ],
+         "div": 74.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          2
+         ],
+         "names": [
+          "驕陽雄心",
+          "粵港資駒"
+         ],
+         "div": 31.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          9
+         ],
+         "names": [
+          "粵港資駒",
+          "假面勇士"
+         ],
+         "div": 56.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 72.5,
+        "payout_pla": 55.5,
+        "payout_total": 128.0,
+        "net": 28.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 9,
@@ -7994,12 +8118,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 27,
+  "races_reviewed": 28,
   "top1_hits_live": 3,
-  "winner_in_top3_live": 17,
-  "winner_in_top5_live": 18,
+  "winner_in_top3_live": 18,
+  "winner_in_top5_live": 19,
   "winner_groups": {
-   "confidence3": 17,
+   "confidence3": 18,
    "longshot2": 1,
    "watch": 0,
    "outside": 9
@@ -8008,9 +8132,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2302,
-  "logloss_market_avg": 2.2302,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 27 reviewed races: top1 WIN -69.1%, 3+2 list WIN -13.6%, 3+2 list PLA -6.5%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2363,
+  "logloss_market_avg": 2.2363,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 28 reviewed races: top1 WIN -70.2%, 3+2 list WIN -11.5%, 3+2 list PLA -5.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
