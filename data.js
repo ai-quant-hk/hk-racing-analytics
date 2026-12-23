@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 18:34 HKT",
+ "updated_at": "2026-12-23 19:01 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 20,
-   "picks": 100,
+   "races_reviewed": 21,
+   "picks": 105,
    "bins": [
     {
      "lo": 0.0,
@@ -177,10 +177,10 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 41,
-     "pred_pct": 9.5,
-     "actual_pct": 7.3,
-     "ci95_pp": 8.5,
+     "n": 44,
+     "pred_pct": 9.6,
+     "actual_pct": 6.8,
+     "ci95_pp": 7.9,
      "wins": 3
     },
     {
@@ -195,10 +195,10 @@ window.SITE_DATA = {
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 17,
-     "pred_pct": 20.3,
-     "actual_pct": 11.8,
-     "ci95_pp": 15.5,
+     "n": 19,
+     "pred_pct": 20.1,
+     "actual_pct": 10.5,
+     "ci95_pp": 14.2,
      "wins": 2
     },
     {
@@ -5967,7 +5967,95 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "水星讓賽 1650米 第五班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 11,
+      "winner_name": "精算特殊",
+      "winner_group": "outside",
+      "winner_group_label": "名單以外",
+      "structural": "冠軍11號精算特殊屬名單外（臨場排名第7、基本面參考第12、最終賠率12.1）；頭4名：11號精算特殊（名單外）、8號萬事勝利（冷門備選）、1號富裕君子（三甲主力）、4號良駒好友（名單外），名單馬入頭4名共2匹。累計21場：三甲主力命中12場（57.1%，基線60.9%）、3+2覆蓋12場（57.1%，基線78.7%）、冷門備選0、落飛留意0、名單外9。基本面與市場配對log loss差總和+6.2066（21場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-2.919、原始z=-2.919、修正門檻2.394、修正後p=0.0105，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計7勝對預期6.504勝（n=56）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": false,
+      "placements": "1: 11號精算特殊；2: 8號萬事勝利；3: 1號富裕君子；4: 4號良駒好友；5: 9號銳一；6: 5號駿美一生；7: 12號威威父子；8: 10號駟跑得；9: 3號暴風一族；10: 7號多彩多姿；11: 6號鑽得勝；12: 2號榮耀盛甲",
+      "note": "冠軍11號精算特殊（名單外、臨場第7、T-3獨贏15、最終12.1，獨贏派121.50）勝出；頭4名依次11號精算特殊（名單外）、8號萬事勝利（冷門備選）、1號富裕君子（三甲主力）、4號良駒好友（名單外）；首選9號銳一跑第5名，top1未中。臨場版log loss 2.9140、Brier 1.0086；初步版log loss 2.8477（冠軍初步排第8）；基本面參考log loss 3.3555、冠軍排第12。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口18:40開跑關閉）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：1號富裕君子（無明顯變化，+0.69pp）跑第3名；11號精算特殊（無明顯變化，+0.33pp）跑第1名；6號鑽得勝（無明顯變化，+0.28pp）跑第11名；強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[6]實際0勝對T-3預期0.113勝（n=1）；冠軍11號尾段由臨場15至最終12.1；最終市場log loss 2.6932 對臨場版 2.9140。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第1-9場全部「--」，無退出/後備補上/換騎師/配備變更/負磅更改。",
+      "rank_prelim": 8,
+      "rank_live": 7,
+      "rank_correction": null,
+      "rank_market": 6,
+      "logloss_live": 2.914042,
+      "logloss_correction": null,
+      "logloss_market": 2.914042,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 9,
+         "horse_name": "銳一",
+         "rank": 1,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "富裕君子",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 24.0
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "鑽得勝",
+         "rank": 3,
+         "pos": 11,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "萬事勝利",
+         "rank": 4,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 25.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "威威父子",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          8
+         ],
+         "names": [
+          "富裕君子",
+          "萬事勝利"
+         ],
+         "div": 110.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 49.5,
+        "payout_total": 49.5,
+        "net": -50.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 2,
@@ -6701,7 +6789,7 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 20,
+  "races_reviewed": 21,
   "top1_hits_live": 1,
   "winner_in_top3_live": 12,
   "winner_in_top5_live": 12,
@@ -6709,15 +6797,15 @@ window.SITE_DATA = {
    "confidence3": 12,
    "longshot2": 0,
    "watch": 0,
-   "outside": 8
+   "outside": 9
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2985,
-  "logloss_market_avg": 2.2985,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 20 reviewed races: top1 WIN -88.8%, 3+2 list WIN -29.8%, 3+2 list PLA -7.3%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.3278,
+  "logloss_market_avg": 2.3278,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 21 reviewed races: top1 WIN -89.3%, 3+2 list WIN -33.1%, 3+2 list PLA -7.0%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
