@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 21:38 HKT",
+ "updated_at": "2026-12-23 22:00 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 26,
-   "picks": 130,
+   "races_reviewed": 27,
+   "picks": 135,
    "bins": [
     {
      "lo": 0.0,
@@ -177,38 +177,38 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 52,
-     "pred_pct": 9.6,
-     "actual_pct": 7.7,
-     "ci95_pp": 7.6,
+     "n": 54,
+     "pred_pct": 9.5,
+     "actual_pct": 7.4,
+     "ci95_pp": 7.3,
      "wins": 4
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 34,
-     "pred_pct": 14.2,
-     "actual_pct": 23.5,
-     "ci95_pp": 13.8,
+     "n": 35,
+     "pred_pct": 14.1,
+     "actual_pct": 22.9,
+     "ci95_pp": 13.5,
      "wins": 8
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 21,
+     "n": 22,
      "pred_pct": 20.0,
-     "actual_pct": 9.5,
-     "ci95_pp": 13.1,
+     "actual_pct": 9.1,
+     "ci95_pp": 12.6,
      "wins": 2
     },
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 11,
-     "pred_pct": 25.7,
-     "actual_pct": 18.2,
-     "ci95_pp": 21.3,
-     "wins": 2
+     "n": 12,
+     "pred_pct": 25.8,
+     "actual_pct": 25.0,
+     "ci95_pp": 22.2,
+     "wins": 3
     },
     {
      "lo": 0.3,
@@ -7599,7 +7599,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "土星讓賽 1200米 第三班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 10,
+      "winner_name": "明德輝煌",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍10號明德輝煌屬三甲主力（臨場排名第1、基本面參考第1、最終賠率3.8），首選命中；頭4名：10號明德輝煌（三甲主力）、8號喵喵怪（三甲主力）、7號烈焰光芒（三甲主力）、5號快活英雄（名單外），名單馬包辦頭3名（入頭4名共3匹）。累計27場：三甲主力命中17場（63.0%，基線60.9%）、3+2覆蓋18場（66.7%，基線78.7%）、冷門備選1、落飛留意0、名單外9。基本面與市場配對log loss差總和+8.3574（27場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.700、原始z=-3.700、修正門檻2.394、修正後p=0.0006，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8勝對預期8.368勝（n=73）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 10號明德輝煌；2: 8號喵喵怪；3: 7號烈焰光芒；4: 5號快活英雄；5: 4號家樂龍駒；6: 11號從化之星；7: 3號乘數表；8: 6號唯美動人；9: 1號勇敢巨星；10: 12號高速婆婆；11: 9號北地烈馬；12: 2號藍美驕陽",
+      "note": "冠軍10號明德輝煌（三甲主力、臨場第1、T-3獨贏3.0、最終3.8，獨贏派38.00）勝出；頭4名依次10號明德輝煌（三甲主力）、8號喵喵怪（三甲主力）、7號烈焰光芒（三甲主力）、5號快活英雄（名單外）；首選10號明德輝煌跑第1名，top1命中；三甲主力包辦頭3名。臨場版log loss 1.3005、Brier 0.6096；初步版log loss 2.5837（冠軍初步排第7）；基本面參考log loss 1.7105、冠軍排第1。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口21:45開跑關閉）。賽果經雙源核實門檻先入帳：21:47雙源未公佈、21:52 bet.hkjc.com未公佈而localresults仍標預計派彩，兩輪均擋住；21:57重讀雙源齊全、預計標示消失、派彩一致先通過。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：7號烈焰光芒（中落飛，+3.73pp）跑第3名；10號明德輝煌（輕微受注，+0.86pp）跑第1名；8號喵喵怪（無明顯變化，+0.62pp）跑第2名。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[6, 7, 8]實際0勝對T-3預期0.387勝（n=3）；冠軍10號尾段由臨場3.0至最終3.8；最終市場log loss 1.5376 對臨場版 1.3005。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第8-9場全部「--」（21:57核實），無退出/後備補上/換騎師/配備更改。",
+      "rank_prelim": 7,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.300509,
+      "logloss_correction": null,
+      "logloss_market": 1.300509,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 10,
+         "horse_name": "明德輝煌",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 38.0,
+         "pla_div": 14.5
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "烈焰光芒",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 17.5
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "喵喵怪",
+         "rank": 3,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 16.5
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "勇敢巨星",
+         "rank": 4,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "乘數表",
+         "rank": 5,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          8,
+          10
+         ],
+         "names": [
+          "喵喵怪",
+          "明德輝煌"
+         ],
+         "div": 81.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          8,
+          10
+         ],
+         "names": [
+          "喵喵怪",
+          "明德輝煌"
+         ],
+         "div": 31.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          10
+         ],
+         "names": [
+          "烈焰光芒",
+          "明德輝煌"
+         ],
+         "div": 32.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          8
+         ],
+         "names": [
+          "烈焰光芒",
+          "喵喵怪"
+         ],
+         "div": 33.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 38.0,
+        "payout_pla": 48.5,
+        "payout_total": 86.5,
+        "net": -13.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 8,
@@ -7787,12 +7911,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 26,
-  "top1_hits_live": 2,
-  "winner_in_top3_live": 16,
-  "winner_in_top5_live": 17,
+  "races_reviewed": 27,
+  "top1_hits_live": 3,
+  "winner_in_top3_live": 17,
+  "winner_in_top5_live": 18,
   "winner_groups": {
-   "confidence3": 16,
+   "confidence3": 17,
    "longshot2": 1,
    "watch": 0,
    "outside": 9
@@ -7801,9 +7925,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.266,
-  "logloss_market_avg": 2.266,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 26 reviewed races: top1 WIN -82.5%, 3+2 list WIN -13.2%, 3+2 list PLA -6.7%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2302,
+  "logloss_market_avg": 2.2302,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 27 reviewed races: top1 WIN -69.1%, 3+2 list WIN -13.6%, 3+2 list PLA -6.5%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
