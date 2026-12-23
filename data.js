@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 20:02 HKT",
+ "updated_at": "2026-12-23 20:29 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 23,
-   "picks": 115,
+   "races_reviewed": 24,
+   "picks": 120,
    "bins": [
     {
      "lo": 0.0,
@@ -177,38 +177,38 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 49,
+     "n": 51,
      "pred_pct": 9.6,
-     "actual_pct": 8.2,
-     "ci95_pp": 8.0,
+     "actual_pct": 7.8,
+     "ci95_pp": 7.7,
      "wins": 4
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 29,
-     "pred_pct": 14.1,
-     "actual_pct": 24.1,
-     "ci95_pp": 14.9,
+     "n": 30,
+     "pred_pct": 14.0,
+     "actual_pct": 23.3,
+     "ci95_pp": 14.6,
      "wins": 7
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 19,
+     "n": 20,
      "pred_pct": 20.1,
-     "actual_pct": 10.5,
-     "ci95_pp": 14.2,
+     "actual_pct": 10.0,
+     "ci95_pp": 13.7,
      "wins": 2
     },
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 9,
+     "n": 10,
      "pred_pct": 25.4,
-     "actual_pct": 11.1,
-     "ci95_pp": 20.8,
-     "wins": 1
+     "actual_pct": 20.0,
+     "ci95_pp": 22.7,
+     "wins": 2
     },
     {
      "lo": 0.3,
@@ -6765,7 +6765,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "木星讓賽 1200米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 9,
+      "winner_name": "天寶威威",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍9號天寶威威屬三甲主力（臨場排名第1、基本面參考第3、最終賠率2.3）；頭4名：9號天寶威威（三甲主力）、1號首飾悟空（三甲主力）、6號醒先生（三甲主力）、4號紅愛舍（名單外），名單馬入頭4名共3匹。累計24場：三甲主力命中15場（62.5%，基線60.9%）、3+2覆蓋15場（62.5%，基線78.7%）、冷門備選0、落飛留意0、名單外9。基本面與市場配對log loss差總和+7.0533（24場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.133、原始z=-3.133、修正門檻2.394、修正後p=0.0052，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8勝對預期7.256勝（n=62）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 9號天寶威威；2: 1號首飾悟空；3: 6號醒先生；4: 4號紅愛舍；5: 11號朗日雪峰；6: 10號士登；7: 8號鸚姿威鵡；8: 12號快樂共濟；9: 3號戀愛最火；10: 2號遨遊飛翔；11: 7號睿麗人生；12: 5號正本無敵",
+      "note": "冠軍9號天寶威威（三甲主力、臨場第1、T-3獨贏3.2、最終2.3，獨贏派23.00）勝出；頭4名依次9號天寶威威（三甲主力）、1號首飾悟空（三甲主力）、6號醒先生（三甲主力）、4號紅愛舍（名單外）；首選9號天寶威威跑第1名，top1命中。臨場版log loss 1.3619、Brier 0.6378；初步版log loss 1.7139（冠軍初步排第2）；基本面參考log loss 2.1260、冠軍排第3。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；負磅更改唔觸發更正；更正窗口20:10開跑關閉）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：1號首飾悟空（中落飛，+2.25pp）跑第2名；12號快樂共濟（中落飛，+1.96pp）跑第8名；10號士登（無明顯變化，+0.16pp）跑第6名。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[9, 11, 12]實際1勝對T-3預期0.460勝（n=3）；冠軍9號尾段由臨場3.2至最終2.3；最終市場log loss 1.0309 對臨場版 1.3619。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第4場12號快樂共濟負118磅（19:51公佈），其餘場次「--」，無退出/後備補上/換騎師。",
+      "rank_prelim": 2,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.361879,
+      "logloss_correction": null,
+      "logloss_market": 1.361879,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 9,
+         "horse_name": "天寶威威",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 23.0,
+         "pla_div": 12.5
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "醒先生",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 25.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "首飾悟空",
+         "rank": 3,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 25.0
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "快樂共濟",
+         "rank": 4,
+         "pos": 8,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "朗日雪峰",
+         "rank": 5,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          9
+         ],
+         "names": [
+          "首飾悟空",
+          "天寶威威"
+         ],
+         "div": 113.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          9
+         ],
+         "names": [
+          "首飾悟空",
+          "天寶威威"
+         ],
+         "div": 45.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          6,
+          9
+         ],
+         "names": [
+          "醒先生",
+          "天寶威威"
+         ],
+         "div": 42.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          6
+         ],
+         "names": [
+          "首飾悟空",
+          "醒先生"
+         ],
+         "div": 103.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 23.0,
+        "payout_pla": 62.5,
+        "payout_total": 85.5,
+        "net": -14.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 5,
@@ -7226,12 +7350,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 23,
-  "top1_hits_live": 1,
-  "winner_in_top3_live": 14,
-  "winner_in_top5_live": 14,
+  "races_reviewed": 24,
+  "top1_hits_live": 2,
+  "winner_in_top3_live": 15,
+  "winner_in_top5_live": 15,
   "winner_groups": {
-   "confidence3": 14,
+   "confidence3": 15,
    "longshot2": 0,
    "watch": 0,
    "outside": 9
@@ -7240,9 +7364,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.3118,
-  "logloss_market_avg": 2.3118,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 23 reviewed races: top1 WIN -90.2%, 3+2 list WIN -25.0%, 3+2 list PLA -8.6%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2722,
+  "logloss_market_avg": 2.2722,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 24 reviewed races: top1 WIN -81.0%, 3+2 list WIN -26.2%, 3+2 list PLA -7.2%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
