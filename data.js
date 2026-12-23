@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 19:03 HKT",
+ "updated_at": "2026-12-23 19:22 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 21,
-   "picks": 105,
+   "races_reviewed": 22,
+   "picks": 110,
    "bins": [
     {
      "lo": 0.0,
@@ -177,19 +177,19 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 44,
-     "pred_pct": 9.6,
-     "actual_pct": 6.8,
-     "ci95_pp": 7.9,
-     "wins": 3
+     "n": 47,
+     "pred_pct": 9.5,
+     "actual_pct": 8.5,
+     "ci95_pp": 8.3,
+     "wins": 4
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 26,
+     "n": 27,
      "pred_pct": 14.0,
-     "actual_pct": 23.1,
-     "ci95_pp": 15.5,
+     "actual_pct": 22.2,
+     "ci95_pp": 15.1,
      "wins": 6
     },
     {
@@ -204,10 +204,10 @@ window.SITE_DATA = {
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 7,
+     "n": 8,
      "pred_pct": 25.3,
-     "actual_pct": 14.3,
-     "ci95_pp": 24.4,
+     "actual_pct": 12.5,
+     "ci95_pp": 22.4,
      "wins": 1
     },
     {
@@ -6229,7 +6229,95 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "金星讓賽 1650米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 12,
+      "winner_name": "總統輝煌",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍12號總統輝煌屬三甲主力（臨場排名第3、基本面參考第7、最終賠率10.6）；頭4名：12號總統輝煌（三甲主力）、2號三寶進財（名單外）、1號北斗福星（三甲主力）、7號頑童（三甲主力），名單馬入頭4名共3匹。累計22場：三甲主力命中13場（59.1%，基線60.9%）、3+2覆蓋13場（59.1%，基線78.7%）、冷門備選0、落飛留意0、名單外9。基本面與市場配對log loss差總和+6.5673（22場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.091、原始z=-3.091、修正門檻2.394、修正後p=0.0060，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計7勝對預期6.652勝（n=58）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 12號總統輝煌；2: 2號三寶進財；3: 1號北斗福星；4: 7號頑童；5: 11號愛心萬里；6: 4號劍飛聲；7: 9號飛躍星伴；8: 3號本領非凡；9: 10號玄宇宙；10: 6號加州熱浪；11: 5號鋁神；12: 8號龍騰盛世",
+      "note": "冠軍12號總統輝煌（三甲主力、臨場第3、T-3獨贏8.4、最終10.6，獨贏派106.00）勝出；頭4名依次12號總統輝煌（三甲主力）、2號三寶進財（名單外）、1號北斗福星（三甲主力）、7號頑童（三甲主力）；首選1號北斗福星跑第3名，top1未中。臨場版log loss 2.3449、Brier 0.9353；初步版log loss 2.1190（冠軍初步排第2）；基本面參考log loss 2.7057、冠軍排第7。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口19:10開跑關閉）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：7號頑童（中落飛，+4.78pp）跑第4名；4號劍飛聲（無明顯變化，+0.18pp）跑第6名；2號三寶進財（無明顯變化，-0.04pp）跑第2名。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[6, 11]實際0勝對T-3預期0.148勝（n=2）；冠軍12號尾段由臨場8.4至最終10.6；最終市場log loss 2.5659 對臨場版 2.3449。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第1-9場全部「--」，無退出/後備補上/換騎師/配備變更/負磅更改。",
+      "rank_prelim": 2,
+      "rank_live": 3,
+      "rank_correction": null,
+      "rank_market": 3,
+      "logloss_live": 2.34495,
+      "logloss_correction": null,
+      "logloss_market": 2.34495,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 1,
+         "horse_name": "北斗福星",
+         "rank": 1,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 14.5
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "頑童",
+         "rank": 2,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "總統輝煌",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 106.0,
+         "pla_div": 29.5
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "飛躍星伴",
+         "rank": 4,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 11,
+         "horse_name": "愛心萬里",
+         "rank": 5,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          12
+         ],
+         "names": [
+          "北斗福星",
+          "總統輝煌"
+         ],
+         "div": 64.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 106.0,
+        "payout_pla": 44.0,
+        "payout_total": 150.0,
+        "net": 50.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 3,
@@ -6872,12 +6960,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 21,
+  "races_reviewed": 22,
   "top1_hits_live": 1,
-  "winner_in_top3_live": 12,
-  "winner_in_top5_live": 12,
+  "winner_in_top3_live": 13,
+  "winner_in_top5_live": 13,
   "winner_groups": {
-   "confidence3": 12,
+   "confidence3": 13,
    "longshot2": 0,
    "watch": 0,
    "outside": 9
@@ -6886,9 +6974,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.3278,
-  "logloss_market_avg": 2.3278,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 21 reviewed races: top1 WIN -89.3%, 3+2 list WIN -33.1%, 3+2 list PLA -7.0%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.3286,
+  "logloss_market_avg": 2.3286,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 22 reviewed races: top1 WIN -89.8%, 3+2 list WIN -26.6%, 3+2 list PLA -7.2%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
