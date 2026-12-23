@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 21:03 HKT",
+ "updated_at": "2026-12-23 21:30 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 25,
-   "picks": 125,
+   "races_reviewed": 26,
+   "picks": 130,
    "bins": [
     {
      "lo": 0.0,
@@ -168,11 +168,11 @@ window.SITE_DATA = {
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 8,
-     "pred_pct": 7.1,
-     "actual_pct": 0.0,
-     "ci95_pp": 16.2,
-     "wins": 0
+     "n": 10,
+     "pred_pct": 7.2,
+     "actual_pct": 10.0,
+     "ci95_pp": 19.3,
+     "wins": 1
     },
     {
      "lo": 0.08,
@@ -186,10 +186,10 @@ window.SITE_DATA = {
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 32,
-     "pred_pct": 14.1,
-     "actual_pct": 25.0,
-     "ci95_pp": 14.4,
+     "n": 34,
+     "pred_pct": 14.2,
+     "actual_pct": 23.5,
+     "ci95_pp": 13.8,
      "wins": 8
     },
     {
@@ -204,10 +204,10 @@ window.SITE_DATA = {
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 10,
-     "pred_pct": 25.4,
-     "actual_pct": 20.0,
-     "ci95_pp": 22.7,
+     "n": 11,
+     "pred_pct": 25.7,
+     "actual_pct": 18.2,
+     "ci95_pp": 21.3,
      "wins": 2
     },
     {
@@ -7337,7 +7337,95 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "木星讓賽 1200米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 8,
+      "winner_name": "鋼鐵安防",
+      "winner_group": "longshot2",
+      "winner_group_label": "冷門備選",
+      "structural": "冠軍8號鋼鐵安防屬冷門備選（臨場排名第5、基本面參考第9、最終賠率18.6），係冷門備選組別首次命中；頭4名：8號鋼鐵安防（冷門備選）、1號非凡時刻（名單外）、3號莊家班（三甲主力）、7號有你有我（名單外），名單馬入頭4名共2匹。累計26場：三甲主力命中16場（61.5%，基線60.9%）、3+2覆蓋17場（65.4%，基線78.7%）、冷門備選1、落飛留意0、名單外9。基本面與市場配對log loss差總和+7.9474（26場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.520、原始z=-3.520、修正門檻2.394、修正後p=0.0013，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8勝對預期7.981勝（n=70）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 8號鋼鐵安防；2: 1號非凡時刻；3: 3號莊家班；4: 7號有你有我；5: 10號燊輝之星；6: 9號奇異歡星；7: 2號安康萬里；8: 5號勝於藍；9: 6號飛輪霸；10: 12號共同享樂；11: 11號同喜；12: 4號逐夢想",
+      "note": "冠軍8號鋼鐵安防（冷門備選、臨場第5、T-3獨贏11、最終18.6，獨贏派186.00）勝出；頭4名依次8號鋼鐵安防（冷門備選）、1號非凡時刻（名單外）、3號莊家班（三甲主力）、7號有你有我（名單外）；首選3號莊家班跑第3名，top1未命中。臨場版log loss 2.6066、Brier 0.9979；初步版log loss 2.4882（冠軍初步排第5）；基本面參考log loss 3.0578、冠軍排第9。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口21:10開跑關閉）。賽果經雙源核實門檻先入帳：21:22 tick因localresults仍標預計派彩且只顯示頭4名而擋住，21:28重讀預計標示消失、名次齊全、雙源派彩一致先通過。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：2號安康萬里（中落飛，+4.02pp）跑第7名；3號莊家班（輕微受注，+1.02pp）跑第3名；8號鋼鐵安防（無明顯變化，+0.64pp）跑第1名。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[5, 9, 11, 12]實際0勝對T-3預期0.258勝（n=4）；冠軍8號尾段由臨場11至最終18.6；最終市場log loss 3.1305 對臨場版 2.6066。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第7-9場全部「--」（21:22及21:28核實），無退出/後備補上/換騎師/配備更改。",
+      "rank_prelim": 5,
+      "rank_live": 5,
+      "rank_correction": null,
+      "rank_market": 5,
+      "logloss_live": 2.606586,
+      "logloss_correction": null,
+      "logloss_market": 2.606586,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 3,
+         "horse_name": "莊家班",
+         "rank": 1,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 17.5
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "安康萬里",
+         "rank": 2,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "奇異歡星",
+         "rank": 3,
+         "pos": 6,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "飛輪霸",
+         "rank": 4,
+         "pos": 9,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "鋼鐵安防",
+         "rank": 5,
+         "pos": 1,
+         "win_div": 186.0,
+         "pla_div": 46.5
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          8
+         ],
+         "names": [
+          "莊家班",
+          "鋼鐵安防"
+         ],
+         "div": 104.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 186.0,
+        "payout_pla": 64.0,
+        "payout_total": 250.0,
+        "net": 150.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 7,
@@ -7616,13 +7704,13 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 25,
+  "races_reviewed": 26,
   "top1_hits_live": 2,
   "winner_in_top3_live": 16,
-  "winner_in_top5_live": 16,
+  "winner_in_top5_live": 17,
   "winner_groups": {
    "confidence3": 16,
-   "longshot2": 0,
+   "longshot2": 1,
    "watch": 0,
    "outside": 9
   },
@@ -7630,9 +7718,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2524,
-  "logloss_market_avg": 2.2524,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 25 reviewed races: top1 WIN -81.8%, 3+2 list WIN -24.6%, 3+2 list PLA -8.0%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.266,
+  "logloss_market_avg": 2.266,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 26 reviewed races: top1 WIN -82.5%, 3+2 list WIN -13.2%, 3+2 list PLA -6.7%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
