@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 20:33 HKT",
+ "updated_at": "2026-12-23 20:52 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 24,
-   "picks": 120,
+   "races_reviewed": 25,
+   "picks": 125,
    "bins": [
     {
      "lo": 0.0,
@@ -168,37 +168,37 @@ window.SITE_DATA = {
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 7,
-     "pred_pct": 7.0,
+     "n": 8,
+     "pred_pct": 7.1,
      "actual_pct": 0.0,
-     "ci95_pp": 17.7,
+     "ci95_pp": 16.2,
      "wins": 0
     },
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 51,
+     "n": 52,
      "pred_pct": 9.6,
-     "actual_pct": 7.8,
-     "ci95_pp": 7.7,
+     "actual_pct": 7.7,
+     "ci95_pp": 7.6,
      "wins": 4
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 30,
-     "pred_pct": 14.0,
-     "actual_pct": 23.3,
-     "ci95_pp": 14.6,
-     "wins": 7
+     "n": 32,
+     "pred_pct": 14.1,
+     "actual_pct": 25.0,
+     "ci95_pp": 14.4,
+     "wins": 8
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 20,
-     "pred_pct": 20.1,
-     "actual_pct": 10.0,
-     "ci95_pp": 13.7,
+     "n": 21,
+     "pred_pct": 20.0,
+     "actual_pct": 9.5,
+     "ci95_pp": 13.1,
      "wins": 2
     },
     {
@@ -7063,7 +7063,107 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "金星讓賽 1650米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 6,
+      "winner_name": "步風雷",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍6號步風雷屬三甲主力（臨場排名第2、基本面參考第3、最終賠率5.7）；頭4名：6號步風雷（三甲主力）、5號有情有義（三甲主力）、10號巴閉仔（名單外）、2號傲視同群（冷門備選），名單馬入頭4名共3匹。累計25場：三甲主力命中16場（64.0%，基線60.9%）、3+2覆蓋16場（64.0%，基線78.7%）、冷門備選0、落飛留意0、名單外9。基本面與市場配對log loss差總和+7.4963（25場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.325、原始z=-3.325、修正門檻2.394、修正後p=0.0027，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8勝對預期7.723勝（n=66）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 6號步風雷；2: 5號有情有義；3: 10號巴閉仔；4: 2號傲視同群；5: 8號奮鬥輝煌；6: 3號上浦福旺；7: 1號部族高手；8: 9號威力非凡；9: 7號銳逸；10: 12號文采風流；11: 4號御登；12: 11號得意佳作",
+      "note": "冠軍6號步風雷（三甲主力、臨場第2、T-3獨贏4.8、最終5.7，獨贏派57.00）勝出；頭4名依次6號步風雷（三甲主力）、5號有情有義（三甲主力）、10號巴閉仔（名單外）、2號傲視同群（冷門備選）；首選5號有情有義跑第2名，top1未命中。臨場版log loss 1.7768、Brier 0.7768；初步版log loss 3.0842（冠軍初步排第10）；基本面參考log loss 2.2198、冠軍排第3。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口20:40開跑關閉）。賽果經雙源核實門檻（bet.hkjc.com + racing.hkjc.com 程式核對全過）先入帳；首讀馬名同基線不吻合已作廢並覆核頁首。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：3號上浦福旺（輕微受注，+1.04pp）跑第6名；5號有情有義（輕微受注，+1.04pp）跑第2名；1號部族高手（無明顯變化，+0.67pp）跑第7名。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[1, 5, 8, 10]實際0勝對T-3預期0.467勝（n=4）；冠軍6號尾段由臨場4.8至最終5.7；最終市場log loss 1.9369 對臨場版 1.7768。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第5-9場全部「--」（20:32及約20:50核實），無退出/後備補上/換騎師/配備更改。",
+      "rank_prelim": 10,
+      "rank_live": 2,
+      "rank_correction": null,
+      "rank_market": 2,
+      "logloss_live": 1.776845,
+      "logloss_correction": null,
+      "logloss_market": 1.776845,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 5,
+         "horse_name": "有情有義",
+         "rank": 1,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 15.5
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "步風雷",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 57.0,
+         "pla_div": 20.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "部族高手",
+         "rank": 3,
+         "pos": 7,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "奮鬥輝煌",
+         "rank": 4,
+         "pos": 5,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "傲視同群",
+         "rank": 5,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          5,
+          6
+         ],
+         "names": [
+          "有情有義",
+          "步風雷"
+         ],
+         "div": 125.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          6
+         ],
+         "names": [
+          "有情有義",
+          "步風雷"
+         ],
+         "div": 47.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 57.0,
+        "payout_pla": 35.5,
+        "payout_total": 92.5,
+        "net": -7.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 6,
@@ -7433,12 +7533,12 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 24,
+  "races_reviewed": 25,
   "top1_hits_live": 2,
-  "winner_in_top3_live": 15,
-  "winner_in_top5_live": 15,
+  "winner_in_top3_live": 16,
+  "winner_in_top5_live": 16,
   "winner_groups": {
-   "confidence3": 15,
+   "confidence3": 16,
    "longshot2": 0,
    "watch": 0,
    "outside": 9
@@ -7447,9 +7547,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2722,
-  "logloss_market_avg": 2.2722,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 24 reviewed races: top1 WIN -81.0%, 3+2 list WIN -26.2%, 3+2 list PLA -7.2%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2524,
+  "logloss_market_avg": 2.2524,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 25 reviewed races: top1 WIN -81.8%, 3+2 list WIN -24.6%, 3+2 list PLA -8.0%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
