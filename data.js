@@ -1,56 +1,17 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-23 22:43 HKT",
+ "updated_at": "2026-12-23 23:08 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
-  "date": "2026-12-23",
-  "weekday": "星期三",
-  "venue": "HV",
-  "venue_zh": "跑馬地",
-  "course": "C+3 賽道（向後移欄）",
-  "status": "prelim_issued",
-  "races": [
-   {
-    "race_no": 1,
-    "start_time_hkt": "18:40"
-   },
-   {
-    "race_no": 2,
-    "start_time_hkt": "19:10"
-   },
-   {
-    "race_no": 3,
-    "start_time_hkt": "19:40"
-   },
-   {
-    "race_no": 4,
-    "start_time_hkt": "20:10"
-   },
-   {
-    "race_no": 5,
-    "start_time_hkt": "20:40"
-   },
-   {
-    "race_no": 6,
-    "start_time_hkt": "21:10"
-   },
-   {
-    "race_no": 7,
-    "start_time_hkt": "21:45"
-   },
-   {
-    "race_no": 8,
-    "start_time_hkt": "22:15"
-   },
-   {
-    "race_no": 9,
-    "start_time_hkt": "22:50"
-   }
-  ],
-  "starters": 108,
-  "reserves": 17
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "venue": "ST",
+  "venue_zh": "沙田",
+  "course": "",
+  "status": "awaiting_preliminary",
+  "races": []
  },
  "calibration": {
   "backtest": {
@@ -144,8 +105,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 28,
-   "picks": 140,
+   "races_reviewed": 29,
+   "picks": 145,
    "bins": [
     {
      "lo": 0.0,
@@ -177,19 +138,19 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 57,
+     "n": 60,
      "pred_pct": 9.5,
-     "actual_pct": 8.8,
-     "ci95_pp": 7.6,
+     "actual_pct": 8.3,
+     "ci95_pp": 7.2,
      "wins": 5
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 35,
-     "pred_pct": 14.1,
-     "actual_pct": 22.9,
-     "ci95_pp": 13.5,
+     "n": 36,
+     "pred_pct": 14.2,
+     "actual_pct": 22.2,
+     "ci95_pp": 13.2,
      "wins": 8
     },
     {
@@ -204,11 +165,11 @@ window.SITE_DATA = {
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 14,
-     "pred_pct": 25.9,
-     "actual_pct": 21.4,
-     "ci95_pp": 20.0,
-     "wins": 3
+     "n": 15,
+     "pred_pct": 26.0,
+     "actual_pct": 26.7,
+     "ci95_pp": 20.5,
+     "wins": 4
     },
     {
      "lo": 0.3,
@@ -8195,18 +8156,93 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "海王星讓賽 1650米 第二班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 5,
+      "winner_name": "幸運派彩",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍5號幸運派彩屬三甲主力（臨場排名第1、基本面參考第3、最終賠率2.8），首選命中；頭4名：5號幸運派彩（三甲主力）、8號一起美麗（名單外）、9號觀眾之力（名單外）、12號盈好威楓（三甲主力），名單馬入頭4名共2匹（冠軍同第4名），第2、3名屬名單外。累計29場：三甲主力命中19場（65.5%，基線60.9%）、3+2覆蓋20場（69.0%，基線78.7%）、冷門備選1、落飛留意0、名單外9。基本面與市場配對log loss差總和+8.3813（29場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.351、原始z=-3.351、修正門檻2.394、修正後p=0.0024，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8.5勝對預期8.598勝（n=75）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 5號幸運派彩；2: 8號一起美麗；3: 9號觀眾之力；4: 12號盈好威楓",
+      "note": "冠軍5號幸運派彩（三甲主力、臨場第1、T-3獨贏3.0、最終2.8，獨贏派28.00）勝出；頭4名依次5號幸運派彩（三甲主力）、8號一起美麗（名單外）、9號觀眾之力（名單外）、12號盈好威楓（三甲主力）；首選5號幸運派彩跑第1名，top1命中；第2名8號一起美麗同第3名9號觀眾之力屬名單外，第4名12號盈好威楓屬三甲主力。臨場版log loss 1.3066、Brier 0.5955；初步版log loss 2.3305（冠軍初步排第5）；基本面參考log loss 2.0118、冠軍排第3。",
+      "correction_note": "無臨場更正（名單內馬匹無已核實退出/換騎師；更正窗口22:50開跑關閉）。賽果經雙源核實門檻先入帳：22:57雙源未公佈/預計派彩、23:02 bet.hkjc.com已公佈而localresults仍標預計派彩，兩輪擋住；23:07重讀雙源齊全、預計標示消失、派彩一致先通過。",
+      "steam_note": "臨場落飛（參考點至今升幅最大三匹）：5號幸運派彩（中落飛，+6.72pp）跑第1名；12號盈好威楓（中落飛，+2.43pp）跑第4名；4號極光之子（無明顯變化，+0.21pp）跑第5名或以後（官方未列名次）。強落飛0匹（賠率頁無逐匹投注額，強落飛門檻未可核實，最高標中落飛）。尾段（臨場版至最終賠率）：中落飛以上組別[12]實際0勝對T-3預期0.148勝（n=1）；冠軍5號尾段由臨場3.0至最終2.8；最終市場log loss 1.2352 對臨場版 1.3066。臨場版按更正規則不變（無已核實退出/換騎師）。",
+      "news_note": "無已核實突發消息調整（news_adj全0）；更易事項第9場「--」（22:47核實），無退出/後備補上/換騎師/配備更改。",
+      "rank_prelim": 5,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.306585,
+      "logloss_correction": null,
+      "logloss_market": 1.306585,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 5,
+         "horse_name": "幸運派彩",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 28.0,
+         "pla_div": 13.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "盈好威楓",
+         "rank": 2,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "極光之子",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "時時勇進",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "包裝福星",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 28.0,
+        "payout_pla": 13.5,
+        "payout_total": 41.5,
+        "net": -58.5
+       },
+       "combo_data_missing": false
+      }
+     }
     }
    ]
   }
  ],
  "cumulative": {
-  "races_reviewed": 28,
-  "top1_hits_live": 3,
-  "winner_in_top3_live": 18,
-  "winner_in_top5_live": 19,
+  "races_reviewed": 29,
+  "top1_hits_live": 4,
+  "winner_in_top3_live": 19,
+  "winner_in_top5_live": 20,
   "winner_groups": {
-   "confidence3": 18,
+   "confidence3": 19,
    "longshot2": 1,
    "watch": 0,
    "outside": 9
@@ -8215,9 +8251,9 @@ window.SITE_DATA = {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2363,
-  "logloss_market_avg": 2.2363,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 28 reviewed races: top1 WIN -70.2%, 3+2 list WIN -11.5%, 3+2 list PLA -5.9%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2042,
+  "logloss_market_avg": 2.2042,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 29 reviewed races: top1 WIN -61.5%, 3+2 list WIN -12.7%, 3+2 list PLA -8.2%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "無需改方向，維持 v1.2",
