@@ -85,10 +85,19 @@ def public_next_meeting(nm, pack_nm=None):
         "venue_zh": nm.get("venue_zh"),
         "course": course_zh(nm.get("course")),
         "status": nm.get("status") or "awaiting_preliminary",
-        "races": [
-            {"race_no": r.get("race_no"), "start_time_hkt": r.get("start_time_hkt")}
-            for r in nm.get("races", [])
-        ],
+        # Ledger next_meeting.races may be a count with race_times_hkt
+        # (2026-12-24 check: shape mismatch left public races empty).
+        "races": (
+            [
+                {"race_no": r.get("race_no"), "start_time_hkt": r.get("start_time_hkt")}
+                for r in nm["races"]
+            ]
+            if isinstance(nm.get("races"), list)
+            else [
+                {"race_no": i + 1, "start_time_hkt": t}
+                for i, t in enumerate(nm.get("race_times_hkt") or [])
+            ]
+        ),
     }
     # Starter/reserve counts come from the captured racecard baseline
     # (authoritative structured source), counted programmatically —
