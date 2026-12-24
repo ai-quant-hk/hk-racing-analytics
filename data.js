@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-24 09:32 HKT",
+ "updated_at": "2026-12-24 10:49 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -8294,6 +8294,17 @@ window.SITE_DATA = {
    "watch": 0,
    "outside": 9
   },
+  "longshot_measurement": {
+   "longshot_total": 58,
+   "longshot_top3": 16,
+   "longshot_top4": 22,
+   "longshot_wins": 2,
+   "confidence3_total": 87,
+   "confidence3_top3": 45,
+   "longshot_top3_pct": 27.6,
+   "longshot_top4_pct": 37.9,
+   "confidence3_top3_pct": 51.7
+  },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
@@ -8423,6 +8434,7 @@ window.SITE_DATA = {
  "governance": "方向/權重變更要證據達門檻（挑戰者樣本外配對 log loss 顯著贏 T-3 市場，z ≥ max(2, 多重測試修正門檻)：試得越多挑戰者，門檻越高，N=3→2.39、N=5→2.58、N=10→2.81、N=20→3.02；且差異具實質意義）加用戶批准；未批准唔套用；沉默唔等於批准",
  "watch_metrics": [
   "冠軍出自邊組（三甲主力／冷門備選／落飛留意／名單以外）累計分佈，對照 60.9%／78.7% 基線",
+  "冷門備選入三甲率（入三甲匹數／冷門備選總匹數，連三甲主力入三甲率對照）",
   "基本面（T=4）與市場配對 log loss 差同 z（累計）",
   "強落飛組別實際勝率 vs T-3 市場預期（增量 pp）",
   "突發消息調整命中紀錄",

@@ -335,6 +335,53 @@ def dividends_block(review, cards):
             "combo_data_missing": not qin and not qpl}
 
 
+def longshot_measurement(meetings):
+    """冷門備選入三甲率 (user approved 2026-12-24, measurement only).
+
+    Recomputed from the ledger every build: live-card rank 4-5 =
+    冷門備選, rank 1-3 = 三甲主力 (contrast), against official
+    placings_detail positions (dead heats keep official pos).
+    Never hand-typed; counts only here, rates derived from counts.
+    """
+    stats = {"longshot_total": 0, "longshot_top3": 0, "longshot_top4": 0,
+             "longshot_wins": 0, "confidence3_total": 0, "confidence3_top3": 0}
+    for m in meetings or []:
+        for r in m.get("races", []) or []:
+            review = r.get("review") or {}
+            if not review:
+                continue
+            live = [c for c in r.get("cards", []) or [] if c.get("stage") == "live"]
+            picks = (live[-1].get("picks") or []) if live else []
+            result = review.get("result") or {}
+            pos = {d.get("horse_no"): d.get("pos")
+                   for d in result.get("placings_detail") or []}
+            placings = result.get("placings") or []
+            for p in picks:
+                rank = p.get("rank")
+                if rank is None or rank > 5:
+                    continue
+                position = pos.get(p.get("horse_no"))
+                if position is None and p.get("horse_no") in placings:
+                    position = placings.index(p.get("horse_no")) + 1
+                if rank <= 3:
+                    stats["confidence3_total"] += 1
+                    if position and position <= 3:
+                        stats["confidence3_top3"] += 1
+                else:
+                    stats["longshot_total"] += 1
+                    if position and position <= 3:
+                        stats["longshot_top3"] += 1
+                    if position and position <= 4:
+                        stats["longshot_top4"] += 1
+                    if position == 1:
+                        stats["longshot_wins"] += 1
+    for num, den, key in (("longshot_top3", "longshot_total", "longshot_top3_pct"),
+                          ("longshot_top4", "longshot_total", "longshot_top4_pct"),
+                          ("confidence3_top3", "confidence3_total", "confidence3_top3_pct")):
+        stats[key] = round(stats[num] / stats[den] * 100, 1) if stats[den] else None
+    return stats
+
+
 def public_meetings(meetings):
     out = []
     groups = {"confidence3": 0, "longshot2": 0, "watch": 0, "outside": 0}
@@ -448,6 +495,7 @@ def main():
             "winner_in_top3_live": cum.get("winner_in_top3_live", 0),
             "winner_in_top5_live": cum.get("winner_in_top5_live", 0),
             "winner_groups": groups,
+            "longshot_measurement": longshot_measurement(ledger.get("meetings", [])),
             "baselines": {"confidence3": 0.609, "top5": 0.7866},
             "logloss_live_avg": round(cum["log_loss_live_total"] / reviewed, 4) if reviewed and cum.get("log_loss_live_total") else None,
             "logloss_market_avg": round(cum["log_loss_market_total"] / reviewed, 4) if reviewed and cum.get("log_loss_market_total") else None,
@@ -498,6 +546,7 @@ def main():
         "governance": pack["governance"],
         "watch_metrics": [
             "冠軍出自邊組（三甲主力／冷門備選／落飛留意／名單以外）累計分佈，對照 60.9%／78.7% 基線",
+            "冷門備選入三甲率（入三甲匹數／冷門備選總匹數，連三甲主力入三甲率對照）",
             "基本面（T=4）與市場配對 log loss 差同 z（累計）",
             "強落飛組別實際勝率 vs T-3 市場預期（增量 pp）",
             "突發消息調整命中紀錄",

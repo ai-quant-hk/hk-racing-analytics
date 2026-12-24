@@ -129,6 +129,16 @@
       groupBar("落飛留意出冠軍", "第 6–10 名強落飛，只留意唔入名單", groups.watch || 0, null) +
       groupBar("名單以外出冠軍", "冠軍唔喺我哋揀嘅馬入面（冇包到）", groups.outside || 0, null) +
       '<p class="muted">落飛留意加名單外合計，長期約 21.3% 冠軍會喺 5 匹名單以外（1,987 場重跑）。</p>';
+    var lm = cum.longshot_measurement || {};
+    if (lm.longshot_total) {
+      h += '<h3>冷門備選入三甲率</h3>' +
+        '<p class="muted">冷門備選係備選，唔係主力：入到頭三名都算做到嘢，唔應該只睇贏唔贏冠軍。呢度數返累計有幾多匹冷門備選真係入到三甲，同三甲主力對照。</p>' +
+        '<div class="big-stats">' +
+        '<div class="stat"><div class="v" style="font-size:1.15rem">' + lm.longshot_top3 + "/" + lm.longshot_total + "（" + pct(lm.longshot_top3_pct) + '）</div><div class="k">冷門備選入三甲（匹數／總匹數）</div></div>' +
+        '<div class="stat"><div class="v" style="font-size:1.15rem">' + lm.confidence3_top3 + "/" + lm.confidence3_total + "（" + pct(lm.confidence3_top3_pct) + '）</div><div class="k">三甲主力入三甲（對照）</div></div>' +
+        '<div class="stat"><div class="v" style="font-size:1.15rem">' + lm.longshot_top4 + "/" + lm.longshot_total + "（" + pct(lm.longshot_top4_pct) + '）</div><div class="k">冷門備選入頭四名</div></div>' +
+        '<div class="stat"><div class="v" style="font-size:1.15rem">' + lm.longshot_wins + '</div><div class="k">冷門備選贏出冠軍（匹次）</div></div></div>';
+    }
     if (reviewed > 0) {
       h += '<details class="adv-box"><summary>進階數字（準確度分數，唔睇都得）</summary>' +
         '<p class="muted">準確度分數（log loss）越低越準，用嚟比較臨場版同市場邊個準啲，唔係中獎機會。</p><div class="big-stats">' +
@@ -139,6 +149,7 @@
     return h;
   }
   function plainWatch(w) {
+    if (w.indexOf("冷門備選入三甲率") >= 0) return ["冷門備選入三甲率", "冷門備選係備選，入到頭三名都算做到嘢；數返入三甲比率，同三甲主力對照，唔只睇贏唔贏。"];
     if (w.indexOf("冠軍出自") >= 0 || w.indexOf("冠軍組別") >= 0) return ["冠軍出自邊組", "名單包唔包到冠軍，同長期基準（約 78.7%）比差幾遠。"];
     if (w.indexOf("log loss") >= 0 || w.indexOf("基本面") >= 0) return ["自己模型同市場邊個準啲", "用進階準確度分數比較；自己模型未贏過市場之前，唔會俾佢影響揀馬。"];
     if (w.indexOf("強落飛") >= 0) return ["強落飛馬匹有冇額外訊息", "突然受注嘅馬，實際勝率有冇高過市場原本嘅預期。"];
