@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-26 15:27 HKT",
+ "updated_at": "2026-12-26 15:30 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -9939,7 +9939,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "冬青讓賽 1200米 第四班",
-     "runners_count": 14
+     "runners_count": 14,
+     "review": {
+      "winner_horse_no": 1,
+      "winner_name": "八玲瓏",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍1號八玲瓏屬三甲主力（臨場排名第1、基本面參考第1、最終賠率3.6），頭4名：1號八玲瓏（三甲主力）、7號太康銘耀（三甲主力）、6號非凡節拍（三甲主力）、10號溫暖旋風（名單外），頭3名全屬三甲主力，冷門備選14號第5、9號第11，首選命中。累計35場：三甲主力命中22場（62.9%，基線60.9%）、3+2覆蓋25場（71.4%，基線78.7%）、冷門備選3、落飛留意0、名單外10。冷門備選入三甲率19/70（27.1%），三甲主力入三甲率56/105（53.3%）。基本面與市場配對log loss差總和+10.7679（35場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.628、原始z=-3.628、修正門檻2.394、修正後p=0.0009，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8.5勝對預期10.237勝（n=92）。臨場版遲發（快照14:52、發出15:01、margin -102秒）已披露，名單用開跑前快照。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 1號八玲瓏；2: 7號太康銘耀；3: 6號非凡節拍；4: 10號溫暖旋風",
+      "note": "冠軍1號八玲瓏（三甲主力、臨場第1、快照獨贏3.0、最終3.6，獨贏派36.00）勝出，首選命中；頭4名依次1號八玲瓏（三甲主力）、7號太康銘耀（三甲主力）、6號非凡節拍（三甲主力）、10號溫暖旋風（名單外）。臨場版log loss 1.3098、Brier 0.5918；初步版log loss 1.2366（冠軍初步排第1）；基本面參考log loss 0.9887、冠軍排第1。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回36.00、位置回57.00（1號15.00+7號19.00+6號23.00）；名單互搭中連贏1,7派92.00同位置Q三組1,7派41.00、1,6派49.00、6,7派59.50（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤（參考點初步版賠率，因14:36幻影表棄用）：14號小魔怪、9號維德天下中落飛，分別跑第5、11；強落飛0匹。尾段（快照14:52至最終賠率）：中落飛以上組別[7, 10, 11]實際0勝對快照預期0.169勝（n=3）；冠軍1號尾段由快照3.0至最終3.6；最終市場log loss 1.4818 對臨場版 1.3098。",
+      "news_note": "無news_adj調整；更易事項第6場「--」，無退出/後備/換騎師。臨場版遲發margin -102秒已披露。",
+      "rank_prelim": 1,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.309782,
+      "logloss_correction": null,
+      "logloss_market": 1.309782,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 1,
+         "horse_name": "八玲瓏",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 36.0,
+         "pla_div": 15.0
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "非凡節拍",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 23.0
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "太康銘耀",
+         "rank": 3,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 19.0
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "小魔怪",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "維德天下",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          7
+         ],
+         "names": [
+          "八玲瓏",
+          "太康銘耀"
+         ],
+         "div": 92.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          7
+         ],
+         "names": [
+          "八玲瓏",
+          "太康銘耀"
+         ],
+         "div": 41.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          6
+         ],
+         "names": [
+          "八玲瓏",
+          "非凡節拍"
+         ],
+         "div": 49.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          6,
+          7
+         ],
+         "names": [
+          "非凡節拍",
+          "太康銘耀"
+         ],
+         "div": 59.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 36.0,
+        "payout_pla": 57.0,
+        "payout_total": 93.0,
+        "net": -7.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 7,
@@ -10483,34 +10607,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 34,
-  "top1_hits_live": 4,
-  "winner_in_top3_live": 21,
-  "winner_in_top5_live": 24,
+  "races_reviewed": 35,
+  "top1_hits_live": 5,
+  "winner_in_top3_live": 22,
+  "winner_in_top5_live": 25,
   "winner_groups": {
-   "confidence3": 21,
+   "confidence3": 22,
    "longshot2": 3,
    "watch": 0,
    "outside": 10
   },
   "longshot_measurement": {
-   "longshot_total": 68,
+   "longshot_total": 70,
    "longshot_top3": 19,
    "longshot_top4": 26,
    "longshot_wins": 4,
-   "confidence3_total": 102,
-   "confidence3_top3": 53,
-   "longshot_top3_pct": 27.9,
-   "longshot_top4_pct": 38.2,
-   "confidence3_top3_pct": 52.0
+   "confidence3_total": 105,
+   "confidence3_top3": 56,
+   "longshot_top3_pct": 27.1,
+   "longshot_top4_pct": 37.1,
+   "confidence3_top3_pct": 53.3
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2185,
-  "logloss_market_avg": 2.2185,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 34 reviewed races: top1 WIN -67.2%, 3+2 list WIN -3.3%, 3+2 list PLA -6.5%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.1926,
+  "logloss_market_avg": 2.1926,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 35 reviewed races: top1 WIN -57.9%, 3+2 list WIN -4.0%, 3+2 list PLA -5.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-23 跑馬地9場，累計29場）：三甲主力19/29、3+2覆蓋20/29，冷門備選首度有冠軍；基本面改善z=-3.351（N=3、修正門檻2.394），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛8.5勝對預期8.598勝（n=75）只記錄。深檢視喺200場或20個賽日先做；改方向要達修正門檻加用戶批准。",
