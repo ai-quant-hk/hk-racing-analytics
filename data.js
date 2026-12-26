@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-26 15:02 HKT",
+ "updated_at": "2026-12-26 15:21 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -9665,7 +9665,107 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "冬青讓賽 1200米 第四班",
-     "runners_count": 14
+     "runners_count": 14,
+     "review": {
+      "winner_horse_no": 14,
+      "winner_name": "神箭",
+      "winner_group": "longshot2",
+      "winner_group_label": "冷門備選",
+      "structural": "冠軍14號神箭屬冷門備選（臨場排名第4、基本面參考第8、最終賠率7.4），頭4名：14號神箭（冷門備選）、4號錶之萬里（三甲主力）、9號王者無雙（名單外）、3號祥勝將鋒（名單外），三甲主力4號第2、1號第10、2號第7，冷門備選12號第5，首選1號未入頭4。累計34場：三甲主力命中21場（61.8%，基線60.9%）、3+2覆蓋24場（70.6%，基線78.7%）、冷門備選3、落飛留意0、名單外10。冷門備選入三甲率19/68（27.9%），三甲主力入三甲率53/102（52.0%）。基本面與市場配對log loss差總和+11.0890（34場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.826、原始z=-3.826、修正門檻2.394、修正後p=0.0004，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計8.5勝對預期10.068勝（n=89）。臨場版遲發（快照14:22、發出14:36、margin -363秒）已披露，名單用開跑前快照。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 14號神箭；2: 4號錶之萬里；3: 9號王者無雙；4: 3號祥勝將鋒",
+      "note": "冠軍14號神箭（冷門備選、臨場第4、快照獨贏8.0、最終7.4，獨贏派74.50）勝出；頭4名依次14號神箭（冷門備選）、4號錶之萬里（三甲主力）、9號王者無雙（名單外）、3號祥勝將鋒（名單外）；首選1號千杯不醉跑第10，top1未命中。臨場版log loss 2.3845、Brier 0.9416；初步版log loss 2.6024（冠軍初步排第8）；基本面參考log loss 3.1637、冠軍排第8。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回74.50、位置回46.50（14號25.50+4號21.00）；名單互搭中連贏4,14派194.00同位置Q 4,14派74.00（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：1號千杯不醉中落飛（參考點14:05至14:22 +9.92個百分點）跑第10；強落飛0匹（無逐匹投注額）。尾段（快照14:22至最終賠率）：中落飛以上組別[3, 4, 9, 12]實際0勝對快照預期0.305勝（n=4）；冠軍14號尾段由快照8.0至最終7.4；最終市場log loss 2.2004 對臨場版 2.3845。",
+      "news_note": "無news_adj調整；更易事項第5場「--」，無退出/後備/換騎師。臨場版遲發margin -363秒已披露。",
+      "rank_prelim": 8,
+      "rank_live": 4,
+      "rank_correction": null,
+      "rank_market": 4,
+      "logloss_live": 2.38449,
+      "logloss_correction": null,
+      "logloss_market": 2.38449,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 1,
+         "horse_name": "千杯不醉",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "晨曦鳳凰",
+         "rank": 2,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "錶之萬里",
+         "rank": 3,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 21.0
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "神箭",
+         "rank": 4,
+         "pos": 1,
+         "win_div": 74.5,
+         "pla_div": 25.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "皇龍天將",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          4,
+          14
+         ],
+         "names": [
+          "錶之萬里",
+          "神箭"
+         ],
+         "div": 194.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          4,
+          14
+         ],
+         "names": [
+          "錶之萬里",
+          "神箭"
+         ],
+         "div": 74.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 74.5,
+        "payout_pla": 46.5,
+        "payout_total": 121.0,
+        "net": 21.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 6,
@@ -10300,34 +10400,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 33,
+  "races_reviewed": 34,
   "top1_hits_live": 4,
   "winner_in_top3_live": 21,
-  "winner_in_top5_live": 23,
+  "winner_in_top5_live": 24,
   "winner_groups": {
    "confidence3": 21,
-   "longshot2": 2,
+   "longshot2": 3,
    "watch": 0,
    "outside": 10
   },
   "longshot_measurement": {
-   "longshot_total": 66,
-   "longshot_top3": 18,
-   "longshot_top4": 25,
-   "longshot_wins": 3,
-   "confidence3_total": 99,
-   "confidence3_top3": 52,
-   "longshot_top3_pct": 27.3,
-   "longshot_top4_pct": 37.9,
-   "confidence3_top3_pct": 52.5
+   "longshot_total": 68,
+   "longshot_top3": 19,
+   "longshot_top4": 26,
+   "longshot_wins": 4,
+   "confidence3_total": 102,
+   "confidence3_top3": 53,
+   "longshot_top3_pct": 27.9,
+   "longshot_top4_pct": 38.2,
+   "confidence3_top3_pct": 52.0
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2135,
-  "logloss_market_avg": 2.2135,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 33 reviewed races: top1 WIN -66.2%, 3+2 list WIN -4.9%, 3+2 list PLA -6.5%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2185,
+  "logloss_market_avg": 2.2185,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 34 reviewed races: top1 WIN -67.2%, 3+2 list WIN -3.3%, 3+2 list PLA -6.5%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-23 跑馬地9場，累計29場）：三甲主力19/29、3+2覆蓋20/29，冷門備選首度有冠軍；基本面改善z=-3.351（N=3、修正門檻2.394），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛8.5勝對預期8.598勝（n=75）只記錄。深檢視喺200場或20個賽日先做；改方向要達修正門檻加用戶批准。",
