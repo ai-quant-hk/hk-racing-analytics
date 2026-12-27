@@ -183,11 +183,17 @@
   var statusLabel = { awaiting_preliminary: "等待初步分析", preliminary_issued: "初步分析已發出", live_monitoring: "臨場監察中", in_progress: "賽事進行中", reviewing: "覆盤中", completed: "已完成覆盤" };
   var ov = "";
   if (nm) {
-    var times = (nm.races || []).map(function (r) { return r.start_time_hkt; });
+    var times = (nm.races || []).map(function (r) { return r.start_time_hkt; }).filter(Boolean);
+    var raceCount = nm.races_count != null ? nm.races_count : (nm.races || []).length;
+    var timeText = times.length
+      ? " · 首場 " + esc(times[0]) + "、尾場 " + esc(times[times.length - 1])
+      : (nm.first_race_expected_hkt
+          ? " · 首場預計 " + esc(nm.first_race_expected_hkt) + "（官方排位表待核實）"
+          : " · 開跑時間待官方公佈");
     ov += '<div class="card"><h2>下一賽日</h2>' +
-      "<p>" + esc(nm.date) + "（" + esc(nm.weekday) + "）" + esc(nm.venue_zh || nm.venue) + " · " + (nm.races || []).length + " 場 · " + esc(nm.course) +
+      "<p>" + esc(nm.date) + "（" + esc(nm.weekday) + "）" + esc(nm.venue_zh || nm.venue) + " · " + raceCount + " 場 · " + esc(nm.course) +
       (nm.starters != null ? " · " + nm.starters + " 匹正選＋" + (nm.reserves || 0) + " 匹後備" : "") +
-      " · 首場 " + esc(times[0] || "") + "、尾場 " + esc(times[times.length - 1] || "") + "</p>" +
+      timeText + "</p>" +
       '<div class="capsules">' +
       '<span class="tag">狀態：' + esc(statusLabel[nm.status] || nm.status || "") + "</span>" +
       '<span class="tag">初步分析：' + esc(nm.prelim_at || "賽日下午") + "</span>" +

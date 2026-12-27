@@ -78,26 +78,36 @@ def course_zh(course):
 def public_next_meeting(nm, pack_nm=None):
     if not nm:
         return None
+    # Ledger next_meeting.races may be a count with race_times_hkt
+    # (2026-12-24 check: shape mismatch left public races empty), or a
+    # count alone before official race times are published
+    # (2026-12-27: count 9 with no times rendered as "0 場" publicly).
+    races = (
+        [
+            {"race_no": r.get("race_no"), "start_time_hkt": r.get("start_time_hkt")}
+            for r in nm["races"]
+        ]
+        if isinstance(nm.get("races"), list)
+        else [
+            {"race_no": i + 1, "start_time_hkt": t}
+            for i, t in enumerate(nm.get("race_times_hkt") or [])
+        ]
+    )
+    races_count = nm["races"] if isinstance(nm.get("races"), int) else len(races)
+    # Internal prep statuses must not leak to the public card as raw codes.
+    status = nm.get("status") or "awaiting_preliminary"
+    if status.startswith(("jobs_created", "prep_")):
+        status = "awaiting_preliminary"
     out = {
         "date": nm.get("date"),
         "weekday": weekday_zh(nm),
         "venue": nm.get("venue"),
         "venue_zh": nm.get("venue_zh"),
         "course": course_zh(nm.get("course")),
-        "status": nm.get("status") or "awaiting_preliminary",
-        # Ledger next_meeting.races may be a count with race_times_hkt
-        # (2026-12-24 check: shape mismatch left public races empty).
-        "races": (
-            [
-                {"race_no": r.get("race_no"), "start_time_hkt": r.get("start_time_hkt")}
-                for r in nm["races"]
-            ]
-            if isinstance(nm.get("races"), list)
-            else [
-                {"race_no": i + 1, "start_time_hkt": t}
-                for i, t in enumerate(nm.get("race_times_hkt") or [])
-            ]
-        ),
+        "status": status,
+        "races": races,
+        "races_count": races_count,
+        "first_race_expected_hkt": nm.get("first_race_expected_hkt"),
     }
     # Starter/reserve counts come from the captured racecard baseline
     # (authoritative structured source), counted programmatically —
