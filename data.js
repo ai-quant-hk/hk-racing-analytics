@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-29 22:26 HKT",
+ "updated_at": "2026-12-29 22:37 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -146,8 +146,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 47,
-   "picks": 235,
+   "races_reviewed": 48,
+   "picks": 240,
    "bins": [
     {
      "lo": 0.0,
@@ -170,28 +170,28 @@ window.SITE_DATA = {
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 15,
-     "pred_pct": 7.0,
-     "actual_pct": 6.7,
-     "ci95_pp": 14.3,
+     "n": 17,
+     "pred_pct": 7.1,
+     "actual_pct": 5.9,
+     "ci95_pp": 13.0,
      "wins": 1
     },
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 100,
+     "n": 101,
      "pred_pct": 9.6,
-     "actual_pct": 11.0,
-     "ci95_pp": 6.2,
+     "actual_pct": 10.9,
+     "ci95_pp": 6.1,
      "wins": 11
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 59,
+     "n": 60,
      "pred_pct": 14.1,
-     "actual_pct": 15.3,
-     "ci95_pp": 9.1,
+     "actual_pct": 15.0,
+     "ci95_pp": 9.0,
      "wins": 9
     },
     {
@@ -224,11 +224,11 @@ window.SITE_DATA = {
     {
      "lo": 0.4,
      "hi": 1.01,
-     "n": 2,
-     "pred_pct": 43.1,
-     "actual_pct": 0.0,
-     "ci95_pp": 32.9,
-     "wins": 0
+     "n": 3,
+     "pred_pct": 42.4,
+     "actual_pct": 33.3,
+     "ci95_pp": 36.5,
+     "wins": 1
     }
    ],
    "note": "即時累計只計名單馬（臨場版 picks），樣本細，僅供參考"
@@ -13403,7 +13403,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "柴灣讓賽（第二組） 1200米 第三班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 5,
+      "winner_name": "何方來聲",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍5號何方來聲屬三甲主力（臨場排名第1、基本面參考第2、最終賠率1.6），頭4名：5號何方來聲（三甲主力）、1號俏眼光（三甲主力）、10號創寶駒（冷門備選）、2號馬達（名單外）；名單馬名次：5號第1、1號第2、8號第9、10號第3、12號第11。累計48場：三甲主力命中29場（60.4%，基線60.9%）、3+2覆蓋34場（70.8%，基線78.7%）、冷門備選5、落飛留意0、名單外14。冷門備選入三甲率28/96（29.2%），三甲主力入三甲率70/144（48.6%）。基本面與市場配對log loss差總和+12.8090（48場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.624、原始z=-3.624、修正門檻2.394、修正後p=0.0009，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計15.5勝對預期14.225勝（n=133）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 5號何方來聲；2: 1號俏眼光；3: 10號創寶駒；4: 2號馬達；5: 4號朗日自強；6: 3號好節拍；7: 6號輝灑自如；8: 11號黃金大亨；9: 8號禾道豐；10: 7號天賦之才；11: 12號自動自覺；12: 9號開心福星",
+      "note": "冠軍5號何方來聲（三甲主力、臨場第1、快照獨贏2.0、最終1.6，獨贏派16.50）勝出；頭4名依次5號何方來聲（三甲主力）、1號俏眼光（三甲主力）、10號創寶駒（冷門備選）、2號馬達（名單外）。名單馬名次：5號第1、1號第2、8號第9、10號第3、12號第11。臨場版log loss 0.8906、Brier 0.3922；初步版log loss 2.8703（冠軍初步排第9）；基本面參考log loss 2.0059、冠軍排第2。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回16.50、位置回53.50；名單互搭中連贏1,5派100.00；位置Q 1,5派41.50、5,10派23.00、1,10派91.00（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上[5, 12]；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照22:18至最終賠率）：中落飛以上組別[5, 10]實際1勝對快照預期0.485勝（n=2）；冠軍5號尾段由快照2.0至最終1.6；最終市場log loss 0.6966 對臨場版 0.8906。",
+      "news_note": "無已核實突發消息調整（news_adj=0）；更易事項第8場11號黃金大亨負115磅已於臨場版記錄，無名單內退出/換騎師觸發更正。雙源核對：bet賽果頁頭4名同派彩與racing localresults一致；瀏覽器回報之第5名後名次/最終賠率與racing頁原文不符，已作廢，改用racing頁原文名次同最終賠率。",
+      "rank_prelim": 9,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 0.890567,
+      "logloss_correction": null,
+      "logloss_market": 0.890567,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 5,
+         "horse_name": "何方來聲",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 16.5,
+         "pla_div": 11.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "俏眼光",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 22.0
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "禾道豐",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "創寶駒",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 20.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "自動自覺",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          1,
+          5
+         ],
+         "names": [
+          "俏眼光",
+          "何方來聲"
+         ],
+         "div": 100.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          5
+         ],
+         "names": [
+          "俏眼光",
+          "何方來聲"
+         ],
+         "div": 41.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          10
+         ],
+         "names": [
+          "何方來聲",
+          "創寶駒"
+         ],
+         "div": 23.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          1,
+          10
+         ],
+         "names": [
+          "俏眼光",
+          "創寶駒"
+         ],
+         "div": 91.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 16.5,
+        "payout_pla": 53.5,
+        "payout_total": 70.0,
+        "net": -30.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 9,
@@ -13500,34 +13624,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 47,
-  "top1_hits_live": 10,
-  "winner_in_top3_live": 28,
-  "winner_in_top5_live": 33,
+  "races_reviewed": 48,
+  "top1_hits_live": 11,
+  "winner_in_top3_live": 29,
+  "winner_in_top5_live": 34,
   "winner_groups": {
-   "confidence3": 28,
+   "confidence3": 29,
    "longshot2": 5,
    "watch": 0,
    "outside": 14
   },
   "longshot_measurement": {
-   "longshot_total": 94,
-   "longshot_top3": 27,
-   "longshot_top4": 37,
+   "longshot_total": 96,
+   "longshot_top3": 28,
+   "longshot_top4": 38,
    "longshot_wins": 6,
-   "confidence3_total": 141,
-   "confidence3_top3": 68,
-   "longshot_top3_pct": 28.7,
-   "longshot_top4_pct": 39.4,
-   "confidence3_top3_pct": 48.2
+   "confidence3_total": 144,
+   "confidence3_top3": 70,
+   "longshot_top3_pct": 29.2,
+   "longshot_top4_pct": 39.6,
+   "confidence3_top3_pct": 48.6
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2023,
-  "logloss_market_avg": 2.2023,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 47 reviewed races: top1 WIN -23.2%, 3+2 list WIN -10.8%, 3+2 list PLA -11.3%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.1749,
+  "logloss_market_avg": 2.1749,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 48 reviewed races: top1 WIN -21.4%, 3+2 list WIN -12.0%, 3+2 list PLA -10.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-26 沙田11場，累計40場）：今日三甲主力4/11、3+2 7/11（基線60.9%/78.7%），累計三甲主力23/40、3+2 27/40；冷門備選入三甲率累計22/80（27.5%），三甲主力59/120（49.2%）；基本面改善z=-2.897（N=3、修正門檻2.394、修正後p=0.0113），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛11.5勝對預期11.918勝（n=110）只記錄。R5/R6臨場版遲過開跑（margin -363/-102秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
