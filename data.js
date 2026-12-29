@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-28 08:29 HKT",
+ "updated_at": "2026-12-29 08:37 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -50,7 +50,9 @@ window.SITE_DATA = {
    }
   ],
   "races_count": 9,
-  "first_race_expected_hkt": "18:40"
+  "first_race_expected_hkt": "18:40",
+  "starters": 108,
+  "reserves": 16
  },
  "calibration": {
   "backtest": {
