@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-29 18:34 HKT",
+ "updated_at": "2026-12-29 18:51 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -146,8 +146,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 40,
-   "picks": 200,
+   "races_reviewed": 41,
+   "picks": 205,
    "bins": [
     {
      "lo": 0.0,
@@ -179,19 +179,19 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 89,
-     "pred_pct": 9.5,
-     "actual_pct": 11.2,
-     "ci95_pp": 6.6,
+     "n": 91,
+     "pred_pct": 9.6,
+     "actual_pct": 11.0,
+     "ci95_pp": 6.5,
      "wins": 10
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 48,
+     "n": 50,
      "pred_pct": 14.1,
-     "actual_pct": 18.8,
-     "ci95_pp": 10.9,
+     "actual_pct": 18.0,
+     "ci95_pp": 10.5,
      "wins": 9
     },
     {
@@ -206,11 +206,11 @@ window.SITE_DATA = {
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 19,
-     "pred_pct": 25.8,
-     "actual_pct": 26.3,
-     "ci95_pp": 18.5,
-     "wins": 5
+     "n": 20,
+     "pred_pct": 25.7,
+     "actual_pct": 30.0,
+     "ci95_pp": 18.7,
+     "wins": 6
     },
     {
      "lo": 0.3,
@@ -11498,7 +11498,95 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "調景嶺讓賽 1650米 第五班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 8,
+      "winner_name": "銳一",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍8號銳一屬三甲主力（臨場排名第1、基本面參考第1、最終賠率2.7），頭4名：8號銳一（三甲主力）、6號安定神駒（名單外）、2號無極勇將（冷門備選）、1號開心五月（三甲主力）；名單馬名次：8號第1、1號第4、7號第5、2號第3、5號第10。累計41場：三甲主力命中24場（58.5%，基線60.9%）、3+2覆蓋28場（68.3%，基線78.7%）、冷門備選4、落飛留意0、名單外13。冷門備選入三甲率23/82（28.0%），三甲主力入三甲率60/123（48.8%）。基本面與市場配對log loss差總和+9.5732（41場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-2.940、原始z=-2.940、修正門檻2.394、修正後p=0.0098，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計12.5勝對預期12.158勝（n=111）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 8號銳一；2: 6號安定神駒；3: 2號無極勇將；4: 1號開心五月；5: 7號獎星；6: 9號幸運福星；7: 3號健康小馬；8: 10號駟跑得；9: 4號勝利君子；10: 5號星光快驅；11: 12號至高心得；12: 11號揚威四海",
+      "note": "冠軍8號銳一（三甲主力、臨場第1、快照獨贏3.4、最終2.7，獨贏派27.00）勝出；頭4名依次8號銳一（三甲主力）、6號安定神駒（名單外）、2號無極勇將（冷門備選）、1號開心五月（三甲主力）。名單馬名次：8號第1、1號第4、7號第5、2號第3、5號第10。臨場版log loss 1.4275、Brier 0.6514；初步版log loss 1.4020（冠軍初步排第1）；基本面參考log loss 1.5669、冠軍排第1。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回27.00、位置回45.50；名單互搭無中連贏；位置Q 2,8派57.50（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上[7]；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照18:33至最終賠率）：中落飛以上組別[8]實際1勝對快照預期0.240勝（n=1）；冠軍8號尾段由快照3.4至最終2.7；最終市場log loss 1.1913 對臨場版 1.4275。",
+      "news_note": "無news_adj調整；更易事項第1場--（18:33及18:38讀，無退出/後備/換騎師）。bet賽果頁18:49、racing賽果頁18:49雙源一致（racing初讀派彩欄標預計派彩、18:51補讀已改標派彩，數字不變），18:51完整名次/最終賠率。",
+      "rank_prelim": 1,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.427529,
+      "logloss_correction": null,
+      "logloss_market": 1.427529,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 8,
+         "horse_name": "銳一",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 27.0,
+         "pla_div": 14.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "開心五月",
+         "rank": 2,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "獎星",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "無極勇將",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 31.5
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "星光快驅",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          8
+         ],
+         "names": [
+          "無極勇將",
+          "銳一"
+         ],
+         "div": 57.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 27.0,
+        "payout_pla": 45.5,
+        "payout_total": 72.5,
+        "net": -27.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 2,
@@ -12232,34 +12320,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 40,
-  "top1_hits_live": 5,
-  "winner_in_top3_live": 23,
-  "winner_in_top5_live": 27,
+  "races_reviewed": 41,
+  "top1_hits_live": 6,
+  "winner_in_top3_live": 24,
+  "winner_in_top5_live": 28,
   "winner_groups": {
-   "confidence3": 23,
+   "confidence3": 24,
    "longshot2": 4,
    "watch": 0,
    "outside": 13
   },
   "longshot_measurement": {
-   "longshot_total": 80,
-   "longshot_top3": 22,
-   "longshot_top4": 30,
+   "longshot_total": 82,
+   "longshot_top3": 23,
+   "longshot_top4": 31,
    "longshot_wins": 5,
-   "confidence3_total": 120,
-   "confidence3_top3": 59,
-   "longshot_top3_pct": 27.5,
-   "longshot_top4_pct": 37.5,
-   "confidence3_top3_pct": 49.2
+   "confidence3_total": 123,
+   "confidence3_top3": 60,
+   "longshot_top3_pct": 28.0,
+   "longshot_top4_pct": 37.8,
+   "confidence3_top3_pct": 48.8
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.267,
-  "logloss_market_avg": 2.267,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 40 reviewed races: top1 WIN -63.1%, 3+2 list WIN -8.3%, 3+2 list PLA -11.1%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2465,
+  "logloss_market_avg": 2.2465,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 41 reviewed races: top1 WIN -57.4%, 3+2 list WIN -9.3%, 3+2 list PLA -11.0%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-26 沙田11場，累計40場）：今日三甲主力4/11、3+2 7/11（基線60.9%/78.7%），累計三甲主力23/40、3+2 27/40；冷門備選入三甲率累計22/80（27.5%），三甲主力59/120（49.2%）；基本面改善z=-2.897（N=3、修正門檻2.394、修正後p=0.0113），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛11.5勝對預期11.918勝（n=110）只記錄。R5/R6臨場版遲過開跑（margin -363/-102秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
