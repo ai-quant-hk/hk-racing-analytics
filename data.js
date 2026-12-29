@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-29 21:11 HKT",
+ "updated_at": "2026-12-29 21:34 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -12892,7 +12892,82 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "寶琳讓賽（第一組） 1200米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 7,
+      "winner_name": "駿驃第一",
+      "winner_group": "outside",
+      "winner_group_label": "名單以外",
+      "structural": "冠軍7號駿驃第一屬名單外（臨場排名第7、基本面參考第7、最終賠率14.0），頭4名：7號駿驃第一（名單外）、3號環球英雄（名單外）、12號勝多多（名單外）、6號鴻圖新星（冷門備選）；名單馬名次：2號第8、10號第10、8號第7、6號第4、1號第5。累計46場：三甲主力命中27場（58.7%，基線60.9%）、3+2覆蓋32場（69.6%，基線78.7%）、冷門備選5、落飛留意0、名單外14。冷門備選入三甲率26/92（28.3%），三甲主力入三甲率67/138（48.6%）。基本面與市場配對log loss差總和+10.5516（46場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.194、原始z=-3.194、修正門檻2.394、修正後p=0.0042，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計14.5勝對預期13.663勝（n=128）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": false,
+      "placements": "1: 7號駿驃第一；2: 3號環球英雄；3: 12號勝多多；4: 6號鴻圖新星；5: 1號蓮冠皇；6: 9號文明福星；7: 8號領袖勁力；8: 2號靖哥哥；9: 11號歷勝；10: 10號牛精新星；11: 4號駿毅快車；12: 5號智勝一籌",
+      "note": "冠軍7號駿驃第一（名單外、臨場第7、快照獨贏16、最終14.0，獨贏派149.50）勝出；頭4名依次7號駿驃第一（名單外）、3號環球英雄（名單外）、12號勝多多（名單外）、6號鴻圖新星（冷門備選）。名單馬名次：2號第8、10號第10、8號第7、6號第4、1號第5。臨場版log loss 2.9790、Brier 1.0858；初步版log loss 2.6453（冠軍初步排第6）；基本面參考log loss 2.8128、冠軍排第7。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回0.00、位置回0.00；名單互搭無中連贏；位置Q無名單互搭命中（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上0匹；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照21:04至最終賠率）：中落飛以上組別[3, 4, 5, 8]實際0勝對快照預期0.221勝（n=4）；冠軍7號尾段由快照16至最終14.0；最終市場log loss 2.8478 對臨場版 2.9790。",
+      "news_note": "無已核實突發消息調整（news_adj=0）；更易事項第6場無退出/換騎師條目（21:25/21:33核實）。",
+      "rank_prelim": 6,
+      "rank_live": 7,
+      "rank_correction": null,
+      "rank_market": 7,
+      "logloss_live": 2.978954,
+      "logloss_correction": null,
+      "logloss_market": 2.978954,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "靖哥哥",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 10,
+         "horse_name": "牛精新星",
+         "rank": 2,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "領袖勁力",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "鴻圖新星",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "蓮冠皇",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 0,
+        "payout_pla": 0,
+        "payout_total": 0,
+        "net": -100
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 7,
@@ -13171,7 +13246,7 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 45,
+  "races_reviewed": 46,
   "top1_hits_live": 9,
   "winner_in_top3_live": 27,
   "winner_in_top5_live": 32,
@@ -13179,26 +13254,26 @@ window.SITE_DATA = {
    "confidence3": 27,
    "longshot2": 5,
    "watch": 0,
-   "outside": 13
+   "outside": 14
   },
   "longshot_measurement": {
-   "longshot_total": 90,
+   "longshot_total": 92,
    "longshot_top3": 26,
-   "longshot_top4": 35,
+   "longshot_top4": 36,
    "longshot_wins": 6,
-   "confidence3_total": 135,
+   "confidence3_total": 138,
    "confidence3_top3": 67,
-   "longshot_top3_pct": 28.9,
-   "longshot_top4_pct": 38.9,
-   "confidence3_top3_pct": 49.6
+   "longshot_top3_pct": 28.3,
+   "longshot_top4_pct": 39.1,
+   "confidence3_top3_pct": 48.6
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2082,
-  "logloss_market_avg": 2.2082,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 45 reviewed races: top1 WIN -26.0%, 3+2 list WIN -8.1%, 3+2 list PLA -9.9%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2249,
+  "logloss_market_avg": 2.2249,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 46 reviewed races: top1 WIN -27.6%, 3+2 list WIN -10.1%, 3+2 list PLA -11.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-26 沙田11場，累計40場）：今日三甲主力4/11、3+2 7/11（基線60.9%/78.7%），累計三甲主力23/40、3+2 27/40；冷門備選入三甲率累計22/80（27.5%），三甲主力59/120（49.2%）；基本面改善z=-2.897（N=3、修正門檻2.394、修正後p=0.0113），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛11.5勝對預期11.918勝（n=110）只記錄。R5/R6臨場版遲過開跑（margin -363/-102秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
