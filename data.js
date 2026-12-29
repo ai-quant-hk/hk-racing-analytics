@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-29 21:06 HKT",
+ "updated_at": "2026-12-29 21:11 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -12594,7 +12594,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "北角讓賽 1000米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 2,
+      "winner_name": "鄉村威龍",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍2號鄉村威龍屬三甲主力（臨場排名第1、基本面參考第1、最終賠率4.6），頭4名：2號鄉村威龍（三甲主力）、8號路路勁（三甲主力）、6號凝聚美麗（冷門備選）、7號友駿同心（名單外）；名單馬名次：2號第1、8號第2、1號第7、5號第6、6號第3。累計45場：三甲主力命中27場（60.0%，基線60.9%）、3+2覆蓋32場（71.1%，基線78.7%）、冷門備選5、落飛留意0、名單外13。冷門備選入三甲率26/90（28.9%），三甲主力入三甲率67/135（49.6%）。基本面與市場配對log loss差總和+10.7177（45場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.268、原始z=-3.268、修正門檻2.394、修正後p=0.0032，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計14.5勝對預期13.442勝（n=124）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 2號鄉村威龍；2: 8號路路勁；3: 6號凝聚美麗；4: 7號友駿同心；5: 4號定風波；6: 5號飛來閃耀；7: 1號星球勇士；8: 9號贏得自在；9: 3號超強六十；10: 12號巨靈神；11: 10號發財金鞍；12: 11號馬運高",
+      "note": "冠軍2號鄉村威龍（三甲主力、臨場第1、快照獨贏3.6、最終4.6，獨贏派46.00）勝出；頭4名依次2號鄉村威龍（三甲主力）、8號路路勁（三甲主力）、6號凝聚美麗（冷門備選）、7號友駿同心（名單外）。名單馬名次：2號第1、8號第2、1號第7、5號第6、6號第3。臨場版log loss 1.4790、Brier 0.6735；初步版log loss 1.5398（冠軍初步排第1）；基本面參考log loss 1.4433、冠軍排第1。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回46.00、位置回62.00；名單互搭中連贏2,8派146.00；位置Q 2,8派53.00、2,6派70.00、6,8派99.50（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上[1]；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照20:36至最終賠率）：中落飛以上組別[1, 11]實際0勝對快照預期0.211勝（n=2）；冠軍2號尾段由快照3.6至最終4.6；最終市場log loss 1.7251 對臨場版 1.4790。",
+      "news_note": "無news_adj調整。bet賽果頁（21:09讀取）同racing賽果頁（21:10讀取）雙源一致：頭4名、WIN/PLA/QIN/QPL派彩全同，兩頁均無預計派彩/臨時標記；完整12名次同最終賠率由racing頁讀取。第6場更正檢查21:10：21:03後無新退出/後備補上/換騎師，最新仍係11號歷勝120磅（20:53），排位表12匹同基線一致，後備未補上。",
+      "rank_prelim": 1,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.478954,
+      "logloss_correction": null,
+      "logloss_market": 1.478954,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "鄉村威龍",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 46.0,
+         "pla_div": 17.5
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "路路勁",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 22.0
+        },
+        {
+         "horse_no": 1,
+         "horse_name": "星球勇士",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "飛來閃耀",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "凝聚美麗",
+         "rank": 5,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 22.5
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          2,
+          8
+         ],
+         "names": [
+          "鄉村威龍",
+          "路路勁"
+         ],
+         "div": 146.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          8
+         ],
+         "names": [
+          "鄉村威龍",
+          "路路勁"
+         ],
+         "div": 53.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          6
+         ],
+         "names": [
+          "鄉村威龍",
+          "凝聚美麗"
+         ],
+         "div": 70.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          6,
+          8
+         ],
+         "names": [
+          "凝聚美麗",
+          "路路勁"
+         ],
+         "div": 99.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 46.0,
+        "payout_pla": 62.0,
+        "payout_total": 108.0,
+        "net": 8.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 6,
@@ -13047,34 +13171,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 44,
-  "top1_hits_live": 8,
-  "winner_in_top3_live": 26,
-  "winner_in_top5_live": 31,
+  "races_reviewed": 45,
+  "top1_hits_live": 9,
+  "winner_in_top3_live": 27,
+  "winner_in_top5_live": 32,
   "winner_groups": {
-   "confidence3": 26,
+   "confidence3": 27,
    "longshot2": 5,
    "watch": 0,
    "outside": 13
   },
   "longshot_measurement": {
-   "longshot_total": 88,
-   "longshot_top3": 25,
-   "longshot_top4": 34,
+   "longshot_total": 90,
+   "longshot_top3": 26,
+   "longshot_top4": 35,
    "longshot_wins": 6,
-   "confidence3_total": 132,
-   "confidence3_top3": 65,
-   "longshot_top3_pct": 28.4,
-   "longshot_top4_pct": 38.6,
-   "confidence3_top3_pct": 49.2
+   "confidence3_total": 135,
+   "confidence3_top3": 67,
+   "longshot_top3_pct": 28.9,
+   "longshot_top4_pct": 38.9,
+   "confidence3_top3_pct": 49.6
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2248,
-  "logloss_market_avg": 2.2248,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 44 reviewed races: top1 WIN -34.8%, 3+2 list WIN -8.1%, 3+2 list PLA -10.7%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2082,
+  "logloss_market_avg": 2.2082,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 45 reviewed races: top1 WIN -26.0%, 3+2 list WIN -8.1%, 3+2 list PLA -9.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-26 沙田11場，累計40場）：今日三甲主力4/11、3+2 7/11（基線60.9%/78.7%），累計三甲主力23/40、3+2 27/40；冷門備選入三甲率累計22/80（27.5%），三甲主力59/120（49.2%）；基本面改善z=-2.897（N=3、修正門檻2.394、修正後p=0.0113），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛11.5勝對預期11.918勝（n=110）只記錄。R5/R6臨場版遲過開跑（margin -363/-102秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
