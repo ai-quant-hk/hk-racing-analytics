@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2026-12-29 19:48 HKT",
+ "updated_at": "2026-12-29 20:00 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -146,8 +146,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 41,
-   "picks": 205,
+   "races_reviewed": 43,
+   "picks": 215,
    "bins": [
     {
      "lo": 0.0,
@@ -179,29 +179,29 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 91,
-     "pred_pct": 9.6,
-     "actual_pct": 11.0,
+     "n": 95,
+     "pred_pct": 9.5,
+     "actual_pct": 11.6,
      "ci95_pp": 6.5,
-     "wins": 10
+     "wins": 11
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 50,
+     "n": 54,
      "pred_pct": 14.1,
-     "actual_pct": 18.0,
-     "ci95_pp": 10.5,
+     "actual_pct": 16.7,
+     "ci95_pp": 9.9,
      "wins": 9
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 28,
+     "n": 29,
      "pred_pct": 20.0,
-     "actual_pct": 7.1,
-     "ci95_pp": 10.3,
-     "wins": 2
+     "actual_pct": 10.3,
+     "ci95_pp": 11.4,
+     "wins": 3
     },
     {
      "lo": 0.23,
@@ -215,10 +215,10 @@ window.SITE_DATA = {
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 2,
-     "pred_pct": 33.5,
+     "n": 3,
+     "pred_pct": 32.8,
      "actual_pct": 0.0,
-     "ci95_pp": 32.9,
+     "ci95_pp": 28.1,
      "wins": 0
     },
     {
@@ -12034,7 +12034,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "寶琳讓賽（第二組） 1200米 第四班",
-     "runners_count": 12
+     "runners_count": 12,
+     "review": {
+      "winner_horse_no": 3,
+      "winner_name": "沙井之友",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍3號沙井之友屬三甲主力（臨場排名第1、基本面參考第4、最終賠率8.0），頭4名：3號沙井之友（三甲主力）、7號老鼠斑（冷門備選）、9號昇龍戰駒（三甲主力）、8號領航多福（冷門備選）；名單馬名次：3號第1、9號第3、12號第5、8號第4、7號第2。累計43場：三甲主力命中25場（58.1%，基線60.9%）、3+2覆蓋30場（69.8%，基線78.7%）、冷門備選5、落飛留意0、名單外13。冷門備選入三甲率25/86（29.1%），三甲主力入三甲率63/129（48.8%）。基本面與市場配對log loss差總和+10.4588（43場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.199、原始z=-3.199、修正門檻2.394、修正後p=0.0041，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計13.5勝對預期12.796勝（n=119）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": true,
+      "winner_in_list": true,
+      "placements": "1: 3號沙井之友；2: 7號老鼠斑；3: 9號昇龍戰駒；4: 8號領航多福；5: 12號團結戰靈；6: 11號棉棉日上；7: 4號埗埼豐；8: 6號比特星；9: 10號永福；10: 1號騰龍四海；11: 5號極速鵰神；12: 2號通情達理",
+      "note": "冠軍3號沙井之友（三甲主力、臨場第1、快照獨贏4.5、最終8.0，獨贏派80.50）勝出；頭4名依次3號沙井之友（三甲主力）、7號老鼠斑（冷門備選）、9號昇龍戰駒（三甲主力）、8號領航多福（冷門備選）。名單馬名次：3號第1、9號第3、12號第5、8號第4、7號第2。臨場版log loss 1.7095、Brier 0.7609；初步版log loss 1.7068（冠軍初步排第1）；基本面參考log loss 2.2183、冠軍排第4。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回80.50、位置回68.00；名單互搭中連贏3,7派241.00；位置Q 3,7派75.00、3,9派91.50、7,9派77.00（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上0匹；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照19:37至最終賠率）：中落飛以上組別[5, 7, 8]實際0勝對快照預期0.283勝（n=3）；冠軍3號尾段由快照4.5至最終8.0；最終市場log loss 2.2838 對臨場版 1.7095。",
+      "news_note": "無news_adj調整；更易事項第3場8號領航多福負122磅（19:23公佈，臨場版已用122），無退出/後備/換騎師。bet賽果頁同racing賽果頁19:59-20:00雙源一致、無臨時標記（首讀幻影錯頁已棄用，補讀頁首確認29/12/2026跑馬地、馬名同基線吻合）。",
+      "rank_prelim": 1,
+      "rank_live": 1,
+      "rank_correction": null,
+      "rank_market": 1,
+      "logloss_live": 1.709485,
+      "logloss_correction": null,
+      "logloss_market": 1.709485,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 3,
+         "horse_name": "沙井之友",
+         "rank": 1,
+         "pos": 1,
+         "win_div": 80.5,
+         "pla_div": 25.5
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "昇龍戰駒",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 23.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "團結戰靈",
+         "rank": 3,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 8,
+         "horse_name": "領航多福",
+         "rank": 4,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "老鼠斑",
+         "rank": 5,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 19.0
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          3,
+          7
+         ],
+         "names": [
+          "沙井之友",
+          "老鼠斑"
+         ],
+         "div": 241.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          7
+         ],
+         "names": [
+          "沙井之友",
+          "老鼠斑"
+         ],
+         "div": 75.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          9
+         ],
+         "names": [
+          "沙井之友",
+          "昇龍戰駒"
+         ],
+         "div": 91.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          7,
+          9
+         ],
+         "names": [
+          "老鼠斑",
+          "昇龍戰駒"
+         ],
+         "div": 77.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 80.5,
+        "payout_pla": 68.0,
+        "payout_total": 148.5,
+        "net": 48.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 4,
@@ -12586,34 +12710,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 42,
-  "top1_hits_live": 6,
-  "winner_in_top3_live": 24,
-  "winner_in_top5_live": 29,
+  "races_reviewed": 43,
+  "top1_hits_live": 7,
+  "winner_in_top3_live": 25,
+  "winner_in_top5_live": 30,
   "winner_groups": {
-   "confidence3": 24,
+   "confidence3": 25,
    "longshot2": 5,
    "watch": 0,
    "outside": 13
   },
   "longshot_measurement": {
-   "longshot_total": 84,
-   "longshot_top3": 24,
-   "longshot_top4": 32,
+   "longshot_total": 86,
+   "longshot_top3": 25,
+   "longshot_top4": 34,
    "longshot_wins": 6,
-   "confidence3_total": 126,
-   "confidence3_top3": 61,
-   "longshot_top3_pct": 28.6,
-   "longshot_top4_pct": 38.1,
-   "confidence3_top3_pct": 48.4
+   "confidence3_total": 129,
+   "confidence3_top3": 63,
+   "longshot_top3_pct": 29.1,
+   "longshot_top4_pct": 39.5,
+   "confidence3_top3_pct": 48.8
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2527,
-  "logloss_market_avg": 2.2527,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 42 reviewed races: top1 WIN -58.5%, 3+2 list WIN -9.1%, 3+2 list PLA -11.1%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.2401,
+  "logloss_market_avg": 2.2401,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 43 reviewed races: top1 WIN -40.7%, 3+2 list WIN -7.4%, 3+2 list PLA -9.9%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-26 沙田11場，累計40場）：今日三甲主力4/11、3+2 7/11（基線60.9%/78.7%），累計三甲主力23/40、3+2 27/40；冷門備選入三甲率累計22/80（27.5%），三甲主力59/120（49.2%）；基本面改善z=-2.897（N=3、修正門檻2.394、修正後p=0.0113），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛11.5勝對預期11.918勝（n=110）只記錄。R5/R6臨場版遲過開跑（margin -363/-102秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
