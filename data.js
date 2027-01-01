@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2027-01-01 15:30 HKT",
+ "updated_at": "2027-01-01 15:36 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -109,8 +109,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 54,
-   "picks": 270,
+   "races_reviewed": 55,
+   "picks": 275,
    "bins": [
     {
      "lo": 0.0,
@@ -133,46 +133,46 @@ window.SITE_DATA = {
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 22,
+     "n": 23,
      "pred_pct": 7.0,
-     "actual_pct": 9.1,
-     "ci95_pp": 12.6,
+     "actual_pct": 8.7,
+     "ci95_pp": 12.2,
      "wins": 2
     },
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 111,
+     "n": 112,
      "pred_pct": 9.6,
-     "actual_pct": 9.9,
+     "actual_pct": 9.8,
      "ci95_pp": 5.6,
      "wins": 11
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 67,
+     "n": 68,
      "pred_pct": 14.1,
-     "actual_pct": 14.9,
-     "ci95_pp": 8.5,
+     "actual_pct": 14.7,
+     "ci95_pp": 8.4,
      "wins": 10
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 34,
-     "pred_pct": 20.0,
-     "actual_pct": 14.7,
-     "ci95_pp": 11.8,
+     "n": 35,
+     "pred_pct": 20.1,
+     "actual_pct": 14.3,
+     "ci95_pp": 11.6,
      "wins": 5
     },
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 23,
+     "n": 24,
      "pred_pct": 25.5,
-     "actual_pct": 30.4,
-     "ci95_pp": 17.6,
+     "actual_pct": 29.2,
+     "ci95_pp": 17.1,
      "wins": 7
     },
     {
@@ -15557,7 +15557,7 @@ window.SITE_DATA = {
     },
     {
      "race_no": 8,
-     "start_time_hkt": "16:05",
+     "start_time_hkt": "16:10",
      "cards": [
       {
        "stage": "prelim",
