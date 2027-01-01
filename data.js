@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2027-01-01 14:36 HKT",
+ "updated_at": "2027-01-01 14:59 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -109,8 +109,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 53,
-   "picks": 265,
+   "races_reviewed": 54,
+   "picks": 270,
    "bins": [
     {
      "lo": 0.0,
@@ -142,28 +142,28 @@ window.SITE_DATA = {
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 110,
+     "n": 111,
      "pred_pct": 9.6,
-     "actual_pct": 10.0,
-     "ci95_pp": 5.7,
+     "actual_pct": 9.9,
+     "ci95_pp": 5.6,
      "wins": 11
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 64,
+     "n": 67,
      "pred_pct": 14.1,
-     "actual_pct": 14.1,
+     "actual_pct": 14.9,
      "ci95_pp": 8.5,
-     "wins": 9
+     "wins": 10
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 33,
-     "pred_pct": 20.1,
-     "actual_pct": 15.2,
-     "ci95_pp": 12.1,
+     "n": 34,
+     "pred_pct": 20.0,
+     "actual_pct": 14.7,
+     "ci95_pp": 11.8,
      "wins": 5
     },
     {
@@ -15029,7 +15029,95 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "花圃讓賽 1000米 第四班",
-     "runners_count": 14
+     "runners_count": 14,
+     "review": {
+      "winner_horse_no": 5,
+      "winner_name": "威武星耀",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍5號威武星耀屬三甲主力（臨場排名第2、基本面參考第7、最終賠率3.1），頭4名：5號威武星耀（三甲主力）、13號幸運大夫（名單外）、6號嫡愛心動（冷門備選）、14號佳佳友（三甲主力）；名單馬名次：2號第10、5號第1、14號第4、6號第3、12號第8。累計54場：三甲主力命中31場（57.4%，基線60.9%）、3+2覆蓋37場（68.5%，基線78.7%）、冷門備選6、落飛留意0、名單外17。冷門備選入三甲率31/108（28.7%），三甲主力入三甲率79/162（48.8%）。基本面與市場配對log loss差總和+14.5111（54場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.732、原始z=-3.732、修正門檻2.394、修正後p=0.0006，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計19.5勝對預期15.973勝（n=153）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 5號威武星耀；2: 13號幸運大夫；3: 6號嫡愛心動；4: 14號佳佳友；5: 11號經典多寶；6: 7號賽馬狂熱；7: 8號日出東方；8: 12號金創福威；9: 1號金聖；10: 2號極速神影；11: 3號一舖掂晒；12: 10號盛世英雄；13: 4號萬勝君子；14: 9號精益飛駒",
+      "note": "冠軍5號威武星耀（三甲主力、臨場第2、快照獨贏4.9、最終3.1，獨贏派31.50）勝出；頭4名依次5號威武星耀（三甲主力）、13號幸運大夫（名單外）、6號嫡愛心動（冷門備選）、14號佳佳友（三甲主力）。名單馬名次：2號第10、5號第1、14號第4、6號第3、12號第8。臨場版log loss 1.7966、Brier 0.7814；初步版log loss 2.2961（冠軍初步排第5）；基本面參考log loss 2.6789、冠軍排第7。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回31.50、位置回40.00；名單互搭無中連贏；位置Q 5,6派51.50（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上[2, 5]；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照14:29至最終賠率）：中落飛以上組別[5, 7, 13]實際1勝對快照預期0.272勝（n=3）；冠軍5號尾段由快照4.9至最終3.1；最終市場log loss 1.3376 對臨場版 1.7966。",
+      "news_note": "無已核實突發消息調整（news_adj=0）；更易事項第5場14:12公佈14號佳佳友將負118磅（基線117磅），無名單內退出/換騎師觸發更正；臨場版14:30:22發出（margin 277秒）。賽後14:44-14:45 racing頁仍顯示預計派彩、bet頁未公佈，雙源閘門擋住覆盤（暫定數字未入ledger）；14:58重讀兩源均無預計/暫定/研訊字眼，頭4名5/13/6/14同WIN/PLA/QIN/QPL派彩逐項一致，閘門通過先覆盤。最終賠率由racing localresults頁逐匹讀取齊14匹。",
+      "rank_prelim": 5,
+      "rank_live": 2,
+      "rank_correction": null,
+      "rank_market": 2,
+      "logloss_live": 1.796593,
+      "logloss_correction": null,
+      "logloss_market": 1.796593,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 2,
+         "horse_name": "極速神影",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "威武星耀",
+         "rank": 2,
+         "pos": 1,
+         "win_div": 31.5,
+         "pla_div": 14.5
+        },
+        {
+         "horse_no": 14,
+         "horse_name": "佳佳友",
+         "rank": 3,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 6,
+         "horse_name": "嫡愛心動",
+         "rank": 4,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 25.5
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "金創福威",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          6
+         ],
+         "names": [
+          "威武星耀",
+          "嫡愛心動"
+         ],
+         "div": 51.5
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 31.5,
+        "payout_pla": 40.0,
+        "payout_total": 71.5,
+        "net": -28.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 6,
@@ -15117,6 +15205,89 @@ window.SITE_DATA = {
        "summary": "無開盤/早上賠率快照，初步版係第一個快照，郁動鏈同落飛標籤臨場版（同初步版比較）先計。獨贏池HK$682,966、位置池HK$428,486，彩池未過百萬（細池）；賠率頁無逐匹投注額，強落飛要彩池份額升≥2pp先成立，未可核實，落飛留意初步版無馬。",
        "data_as_of": "2027-01-01T10:01+08:00",
        "issued_at": "2027-01-01T10:04:27+08:00"
+      },
+      {
+       "stage": "live",
+       "picks": [
+        {
+         "rank": 1,
+         "horse_no": 13,
+         "horse_name": "你知我寶",
+         "market_prob": 25.5,
+         "market_rank": 1,
+         "place_prob": 64.9,
+         "fundamental_rank": 2,
+         "odds": 3.2,
+         "place_odds": 1.8,
+         "steam_label": "無明顯變化",
+         "confidence": "高",
+         "reason": "三甲主力：市場排名第1（25.5%，獨贏3.2）；基本面參考排名第2；近6仗0勝、4次入三甲（3/2/3/6/8/3）；10檔、負121磅、評分46，紀仁安／姚本輝；落飛標籤無明顯變化（參考點初步版10:01至今-0.05個百分點）",
+         "risk": "臨場版以T-3市場排名為決策點；尾段資金只記錄，唔改名單（已核實退出/換騎師除外）"
+        },
+        {
+         "rank": 2,
+         "horse_no": 2,
+         "horse_name": "絲王之王",
+         "market_prob": 21.5,
+         "market_rank": 2,
+         "place_prob": 58.6,
+         "fundamental_rank": 7,
+         "odds": 3.8,
+         "place_odds": 1.7,
+         "steam_label": "輕微受注",
+         "confidence": "高",
+         "reason": "三甲主力：市場排名第2（21.5%，獨贏3.8）；基本面參考排名第7；近4仗0勝、0次入三甲（4/9/7/4）；1檔、負135磅、評分60，艾兆禮／蔡約翰；落飛標籤輕微受注（參考點初步版10:01至今+1.03個百分點）",
+         "risk": "基本面參考只排第7，同市場睇法有分歧"
+        },
+        {
+         "rank": 3,
+         "horse_no": 3,
+         "horse_name": "量子力奇",
+         "market_prob": 13.6,
+         "market_rank": 3,
+         "place_prob": 42.1,
+         "fundamental_rank": 3,
+         "odds": 6.0,
+         "place_odds": 2.5,
+         "steam_label": "中落飛",
+         "confidence": "高",
+         "reason": "三甲主力：市場排名第3（13.6%，獨贏6.0）；基本面參考排名第3；近6仗0勝、1次入三甲（2/6/6/8/6/9）；13檔、負134磅、評分59，潘頓／廖康銘；落飛標籤中落飛（參考點初步版10:01至今+3.38個百分點）",
+         "risk": "13檔偏外，沙田要蝕位"
+        },
+        {
+         "rank": 4,
+         "horse_no": 6,
+         "horse_name": "潮州高球",
+         "market_prob": 11.3,
+         "market_rank": 4,
+         "place_prob": 36.2,
+         "fundamental_rank": 5,
+         "odds": 7.2,
+         "place_odds": 2.4,
+         "steam_label": "中落飛",
+         "confidence": "高",
+         "reason": "冷門備選：市場排名第4（11.3%，獨贏7.2）；基本面參考排名第5；近5仗1勝、1次入三甲（4/6/1/11/12）；11檔、負129磅、評分54，班德禮／羅富全；落飛標籤中落飛（參考點初步版10:01至今+1.93個百分點）；爆冷訊號：入三甲概率36%唔低；落飛標籤中落飛",
+         "risk": "11檔偏外，沙田要蝕位"
+        },
+        {
+         "rank": 5,
+         "horse_no": 4,
+         "horse_name": "隨緣得勝",
+         "market_prob": 6.8,
+         "market_rank": 5,
+         "place_prob": 23.1,
+         "fundamental_rank": 1,
+         "odds": 12,
+         "place_odds": 3.9,
+         "steam_label": "中落飛",
+         "confidence": "高",
+         "reason": "冷門備選：市場排名第5（6.8%，獨贏12）；基本面參考排名第1；近6仗1勝、3次入三甲（10/6/3/1/5/2）；3檔、負131磅、評分56，周俊樂／游達榮；落飛標籤中落飛（參考點初步版10:01至今+1.99個百分點）；爆冷訊號：基本面參考第1高過市場第5；落飛標籤中落飛",
+         "risk": "臨場版以T-3市場排名為決策點；尾段資金只記錄，唔改名單（已核實退出/換騎師除外）"
+        }
+       ],
+       "summary": "臨場版（資料截至14:57，14:58發出，距開跑6分11秒）：市場頭5同初步版有變（初步版[2, 3, 5, 6, 13]→臨場[2, 3, 4, 6, 13]）（三甲主力13號、2號、3號，冷門備選6號、4號）。初步版至今最大升幅係3號量子力奇（+3.38個百分點）。13號你知我寶獨贏3.2、市場勝率25.5%。獨贏池HK$8,212,925、位置池HK$7,403,189；賠率頁無逐匹投注額，強落飛（要彩池份額升≥2個百分點）未可核實，最高標中落飛/輕微受注，排名6–10無強落飛，落飛留意無馬。欄位核對：賠率頁馬名14/14同基線及初步版程式核對一致；檔位/評分/騎師/練馬師/配備基線同初步版逐欄一致；負磅按官方更易事項調整：12號122磅，其餘基線值。更易事項第6場（14:46公佈，14:52-14:53核實）：「12號馬金鑽精靈將負122磅」（基線121磅，負磅+1；WP頁仍顯示121，以更易事項為準）；無退出/後備補上/換騎師/配備更改。",
+       "data_as_of": "2027-01-01T14:57:00+08:00",
+       "issued_at": "2027-01-01T14:58:48+08:00"
       }
      ],
      "race_info": "花園讓賽 1600米 第四班",
@@ -15581,34 +15752,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 53,
+  "races_reviewed": 54,
   "top1_hits_live": 11,
-  "winner_in_top3_live": 30,
-  "winner_in_top5_live": 36,
+  "winner_in_top3_live": 31,
+  "winner_in_top5_live": 37,
   "winner_groups": {
-   "confidence3": 30,
+   "confidence3": 31,
    "longshot2": 6,
    "watch": 0,
    "outside": 17
   },
   "longshot_measurement": {
-   "longshot_total": 106,
-   "longshot_top3": 30,
-   "longshot_top4": 40,
+   "longshot_total": 108,
+   "longshot_top3": 31,
+   "longshot_top4": 41,
    "longshot_wins": 7,
-   "confidence3_total": 159,
-   "confidence3_top3": 78,
-   "longshot_top3_pct": 28.3,
-   "longshot_top4_pct": 37.7,
-   "confidence3_top3_pct": 49.1
+   "confidence3_total": 162,
+   "confidence3_top3": 79,
+   "longshot_top3_pct": 28.7,
+   "longshot_top4_pct": 38.0,
+   "confidence3_top3_pct": 48.8
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2,
-  "logloss_market_avg": 2.2,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 53 reviewed races: top1 WIN -28.8%, 3+2 list WIN -14.3%, 3+2 list PLA -11.9%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.1925,
+  "logloss_market_avg": 2.1925,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 54 reviewed races: top1 WIN -30.1%, 3+2 list WIN -14.7%, 3+2 list PLA -12.0%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-29 跑馬地9場，累計49場）：今日三甲主力6/9、3+2 7/9（基線60.9%/78.7%），累計三甲主力29/49、3+2 34/49；冷門備選入三甲率累計28/98（28.6%），三甲主力71/147（48.3%）；基本面改善z=-3.812（N=3、修正門檻2.394），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛16.5勝對預期14.530勝（n=137）只記錄。R8臨場版遲發（margin -90秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
