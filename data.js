@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2027-01-01 13:24 HKT",
+ "updated_at": "2027-01-01 13:43 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -109,8 +109,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 51,
-   "picks": 255,
+   "races_reviewed": 52,
+   "picks": 260,
    "bins": [
     {
      "lo": 0.0,
@@ -124,20 +124,20 @@ window.SITE_DATA = {
     {
      "lo": 0.02,
      "hi": 0.05,
-     "n": 2,
-     "pred_pct": 4.8,
+     "n": 3,
+     "pred_pct": 4.6,
      "actual_pct": 0.0,
-     "ci95_pp": 32.9,
+     "ci95_pp": 28.1,
      "wins": 0
     },
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 19,
-     "pred_pct": 7.1,
-     "actual_pct": 5.3,
-     "ci95_pp": 11.9,
-     "wins": 1
+     "n": 22,
+     "pred_pct": 7.0,
+     "actual_pct": 9.1,
+     "ci95_pp": 12.6,
+     "wins": 2
     },
     {
      "lo": 0.08,
@@ -187,10 +187,10 @@ window.SITE_DATA = {
     {
      "lo": 0.4,
      "hi": 1.01,
-     "n": 3,
-     "pred_pct": 42.4,
-     "actual_pct": 33.3,
-     "ci95_pp": 36.5,
+     "n": 4,
+     "pred_pct": 48.9,
+     "actual_pct": 25.0,
+     "ci95_pp": 32.7,
      "wins": 1
     }
    ],
@@ -14482,7 +14482,131 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "水泉澳讓賽 1600米 第二班",
-     "runners_count": 7
+     "runners_count": 7,
+     "review": {
+      "winner_horse_no": 5,
+      "winner_name": "櫻花酒杯",
+      "winner_group": "longshot2",
+      "winner_group_label": "冷門備選",
+      "structural": "冠軍5號櫻花酒杯屬冷門備選（臨場排名第4、基本面參考第3、最終賠率11.0），頭4名：5號櫻花酒杯（冷門備選）、7號千帆駒（三甲主力）、3號超輕鬆（三甲主力）、1號包裝戰仕（三甲主力）；名單馬名次：1號第4、3號第3、7號第2、5號第1、4號未入頭4（官方未公佈第5名或以後名次）。累計52場：三甲主力命中30場（57.7%，基線60.9%）、3+2覆蓋36場（69.2%，基線78.7%）、冷門備選6、落飛留意0、名單外16。冷門備選入三甲率30/104（28.8%），三甲主力入三甲率77/156（49.4%）。基本面與市場配對log loss差總和+13.2524（52場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.454、原始z=-3.454、修正門檻2.394、修正後p=0.0017，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計17.5勝對預期15.525勝（n=147）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 5號櫻花酒杯；2: 7號千帆駒；3: 3號超輕鬆；4: 1號包裝戰仕",
+      "note": "冠軍5號櫻花酒杯（冷門備選、臨場第4、快照獨贏14、最終11.0，獨贏派112.50）勝出；頭4名依次5號櫻花酒杯（冷門備選）、7號千帆駒（三甲主力）、3號超輕鬆（三甲主力）、1號包裝戰仕（三甲主力）。名單馬名次：1號第4、3號第3、7號第2、5號第1、4號未入頭4（官方未公佈第5名或以後名次）。臨場版log loss 2.8390、Brier 1.3669；初步版log loss 2.7561（冠軍初步排第4）；基本面參考log loss 1.9488、冠軍排第3。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回112.50、位置回53.50；名單互搭中連贏5,7派207.00；位置Q 5,7派42.50、3,5派85.50、3,7派42.00（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上0匹；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照13:22至最終賠率）：中落飛以上組別[4, 7]實際0勝對快照預期0.111勝（n=2）；冠軍5號尾段由快照14至最終11.0；最終市場log loss 2.6132 對臨場版 2.8390。",
+      "news_note": "無已核實突發消息調整（news_adj=0）；更易事項第3場同第4場13:41讀取均為「--」，無名單內退出/換騎師觸發更正；臨場版13:23:33發出（margin約387秒）。雙源核對：13:37/13:39 racing頁曾標「預計派彩」，13:41兩邊重讀均無臨時標記，頭4名同WIN/PLA/QIN/QPL派彩逐項一致。最終賠率由bet WP頁（頁面更新13:39）讀取齊7匹。",
+      "rank_prelim": 4,
+      "rank_live": 4,
+      "rank_correction": null,
+      "rank_market": 4,
+      "logloss_live": 2.838985,
+      "logloss_correction": null,
+      "logloss_market": 2.838985,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 1,
+         "horse_name": "包裝戰仕",
+         "rank": 1,
+         "pos": 4,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 3,
+         "horse_name": "超輕鬆",
+         "rank": 2,
+         "pos": 3,
+         "win_div": null,
+         "pla_div": 19.0
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "千帆駒",
+         "rank": 3,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 15.0
+        },
+        {
+         "horse_no": 5,
+         "horse_name": "櫻花酒杯",
+         "rank": 4,
+         "pos": 1,
+         "win_div": 112.5,
+         "pla_div": 19.5
+        },
+        {
+         "horse_no": 4,
+         "horse_name": "風再起時",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          5,
+          7
+         ],
+         "names": [
+          "櫻花酒杯",
+          "千帆駒"
+         ],
+         "div": 207.0
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          5,
+          7
+         ],
+         "names": [
+          "櫻花酒杯",
+          "千帆駒"
+         ],
+         "div": 42.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          5
+         ],
+         "names": [
+          "超輕鬆",
+          "櫻花酒杯"
+         ],
+         "div": 85.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          3,
+          7
+         ],
+         "names": [
+          "超輕鬆",
+          "千帆駒"
+         ],
+         "div": 42.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 112.5,
+        "payout_pla": 53.5,
+        "payout_total": 166.0,
+        "net": 66.0
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 4,
@@ -15216,34 +15340,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 51,
+  "races_reviewed": 52,
   "top1_hits_live": 11,
   "winner_in_top3_live": 30,
-  "winner_in_top5_live": 35,
+  "winner_in_top5_live": 36,
   "winner_groups": {
    "confidence3": 30,
-   "longshot2": 5,
+   "longshot2": 6,
    "watch": 0,
    "outside": 16
   },
   "longshot_measurement": {
-   "longshot_total": 102,
-   "longshot_top3": 29,
-   "longshot_top4": 39,
-   "longshot_wins": 6,
-   "confidence3_total": 153,
-   "confidence3_top3": 75,
-   "longshot_top3_pct": 28.4,
-   "longshot_top4_pct": 38.2,
-   "confidence3_top3_pct": 49.0
+   "longshot_total": 104,
+   "longshot_top3": 30,
+   "longshot_top4": 40,
+   "longshot_wins": 7,
+   "confidence3_total": 156,
+   "confidence3_top3": 77,
+   "longshot_top3_pct": 28.8,
+   "longshot_top4_pct": 38.5,
+   "confidence3_top3_pct": 49.4
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.1778,
-  "logloss_market_avg": 2.1778,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 51 reviewed races: top1 WIN -26.0%, 3+2 list WIN -15.3%, 3+2 list PLA -11.2%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.1905,
+  "logloss_market_avg": 2.1905,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 52 reviewed races: top1 WIN -27.4%, 3+2 list WIN -12.6%, 3+2 list PLA -10.8%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-29 跑馬地9場，累計49場）：今日三甲主力6/9、3+2 7/9（基線60.9%/78.7%），累計三甲主力29/49、3+2 34/49；冷門備選入三甲率累計28/98（28.6%），三甲主力71/147（48.3%）；基本面改善z=-3.812（N=3、修正門檻2.394），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛16.5勝對預期14.530勝（n=137）只記錄。R8臨場版遲發（margin -90秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
