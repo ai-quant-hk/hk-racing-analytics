@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2027-01-01 17:07 HKT",
+ "updated_at": "2027-01-01 17:32 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -109,8 +109,8 @@ window.SITE_DATA = {
    ]
   },
   "live": {
-   "races_reviewed": 56,
-   "picks": 280,
+   "races_reviewed": 59,
+   "picks": 295,
    "bins": [
     {
      "lo": 0.0,
@@ -133,47 +133,47 @@ window.SITE_DATA = {
     {
      "lo": 0.05,
      "hi": 0.08,
-     "n": 23,
+     "n": 24,
      "pred_pct": 7.0,
-     "actual_pct": 8.7,
-     "ci95_pp": 12.2,
+     "actual_pct": 8.3,
+     "ci95_pp": 11.8,
      "wins": 2
     },
     {
      "lo": 0.08,
      "hi": 0.12,
-     "n": 115,
+     "n": 120,
      "pred_pct": 9.6,
-     "actual_pct": 10.4,
+     "actual_pct": 10.8,
      "ci95_pp": 5.6,
-     "wins": 12
+     "wins": 13
     },
     {
      "lo": 0.12,
      "hi": 0.17,
-     "n": 68,
+     "n": 72,
      "pred_pct": 14.1,
-     "actual_pct": 14.7,
-     "ci95_pp": 8.4,
-     "wins": 10
+     "actual_pct": 15.3,
+     "ci95_pp": 8.3,
+     "wins": 11
     },
     {
      "lo": 0.17,
      "hi": 0.23,
-     "n": 37,
+     "n": 39,
      "pred_pct": 20.0,
-     "actual_pct": 13.5,
-     "ci95_pp": 11.0,
+     "actual_pct": 12.8,
+     "ci95_pp": 10.6,
      "wins": 5
     },
     {
      "lo": 0.23,
      "hi": 0.3,
-     "n": 24,
-     "pred_pct": 25.5,
-     "actual_pct": 29.2,
-     "ci95_pp": 17.1,
-     "wins": 7
+     "n": 27,
+     "pred_pct": 25.4,
+     "actual_pct": 29.6,
+     "ci95_pp": 16.3,
+     "wins": 8
     },
     {
      "lo": 0.3,
@@ -16399,7 +16399,107 @@ window.SITE_DATA = {
       }
      ],
      "race_info": "櫻桃讓賽 1600米 第三班",
-     "runners_count": 14
+     "runners_count": 14,
+     "review": {
+      "winner_horse_no": 12,
+      "winner_name": "健康波",
+      "winner_group": "confidence3",
+      "winner_group_label": "三甲主力",
+      "structural": "冠軍12號健康波屬三甲主力（臨場排名第3、基本面參考第13、最終賠率5.5），頭4名：12號健康波（三甲主力）、2號泰力（三甲主力）、14號手到快來（名單外）、10號建測羣英（名單外）；名單馬名次：1號第8、2號第2、12號第1、7號第9、9號第12。累計59場：三甲主力命中34場（57.6%，基線60.9%）、3+2覆蓋41場（69.5%，基線78.7%）、冷門備選7、落飛留意0、名單外18。冷門備選入三甲率35/118（29.7%），三甲主力入三甲率86/177（48.6%）。基本面與市場配對log loss差總和+14.9597（59場，基本面較差為正）；挑戰者評估：今次試咗N=3個觀察（基本面配對差、尾段落飛組別、強落飛組別〔0匹，未可測〕），基本面改善z=-3.342、原始z=-3.342、修正門檻2.394、修正後p=0.0025，判定「呢個係支持現行方法嘅證據（基本面明顯差過市場）」。強落飛組別累計0勝對T-3預期0.000勝（n=0）；尾段落飛組別累計22.5勝對預期17.245勝（n=167）。唔改方向/權重/3+2定義/決策點（改方向要達門檻加用戶批准）。",
+      "top1_hit": false,
+      "winner_in_list": true,
+      "placements": "1: 12號健康波；2: 2號泰力；3: 14號手到快來；4: 10號建測羣英；5: 6號共享富裕；6: 8號浪漫鬥士；7: 3號日光明照；8: 1號綠至尊；9: 7號步風影；10: 5號膨才；11: 4號至尊高速；12: 9號自然動力；13: 13號錶之勁勝；14: 11號炎龍",
+      "note": "冠軍12號健康波（三甲主力、臨場第3、快照獨贏5.1、最終5.5，獨贏派55.50）勝出；頭4名依次12號健康波（三甲主力）、2號泰力（三甲主力）、14號手到快來（名單外）、10號建測羣英（名單外）。名單馬名次：1號第8、2號第2、12號第1、7號第9、9號第12。臨場版log loss 1.8300、Brier 0.8062；初步版log loss 1.7721（冠軍初步排第2）；基本面參考log loss 3.5190、冠軍排第13。紙上（每匹$10 WIN/PLA，唔計組合）：名單獨贏回55.50、位置回32.00；名單互搭中連贏2,12派101.50；位置Q 2,12派42.00（只顯示，唔計紙上）。",
+      "correction_note": "",
+      "steam_note": "臨場落飛標籤：中落飛以上[2, 7]；強落飛0匹（無逐匹投注額，未可核實）。尾段（快照17:04至最終賠率）：中落飛以上組別[2, 7]實際0勝對快照預期0.314勝（n=2）；冠軍12號尾段由快照5.1至最終5.5；最終市場log loss 1.9122 對臨場版 1.8300。",
+      "news_note": "無已核實突發消息調整（news_adj=0）；臨場版17:06:18發出（快照17:04，margin 521秒，開跑17:15）。賽後17:21兩源未公佈；17:25 bet頁顯示稍後公佈、racing頁「預計派彩」只列頭4；17:27起兩源公佈正式派彩無暫定字句；17:30 racing列齊14匹名次同逐匹最終獨贏賠率，17:31 bet重讀確認；頭4名12/2/14/10同WIN/PLA/QIN/QPL派彩兩源逐項一致，閘門通過先覆盤。",
+      "rank_prelim": 2,
+      "rank_live": 3,
+      "rank_correction": null,
+      "rank_market": 3,
+      "logloss_live": 1.82996,
+      "logloss_correction": null,
+      "logloss_market": 1.82996,
+      "dividends": {
+       "per_horse": [
+        {
+         "horse_no": 1,
+         "horse_name": "綠至尊",
+         "rank": 1,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 2,
+         "horse_name": "泰力",
+         "rank": 2,
+         "pos": 2,
+         "win_div": null,
+         "pla_div": 14.0
+        },
+        {
+         "horse_no": 12,
+         "horse_name": "健康波",
+         "rank": 3,
+         "pos": 1,
+         "win_div": 55.5,
+         "pla_div": 18.0
+        },
+        {
+         "horse_no": 7,
+         "horse_name": "步風影",
+         "rank": 4,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        },
+        {
+         "horse_no": 9,
+         "horse_name": "自然動力",
+         "rank": 5,
+         "pos": null,
+         "win_div": null,
+         "pla_div": null
+        }
+       ],
+       "combos": [
+        {
+         "type": "QIN",
+         "horses": [
+          2,
+          12
+         ],
+         "names": [
+          "泰力",
+          "健康波"
+         ],
+         "div": 101.5
+        },
+        {
+         "type": "QPL",
+         "horses": [
+          2,
+          12
+         ],
+         "names": [
+          "泰力",
+          "健康波"
+         ],
+         "div": 42.0
+        }
+       ],
+       "paper": {
+        "stake_win": 50,
+        "stake_pla": 50,
+        "payout_win": 55.5,
+        "payout_pla": 32.0,
+        "payout_total": 87.5,
+        "net": -12.5
+       },
+       "combo_data_missing": false
+      }
+     }
     },
     {
      "race_no": 11,
@@ -16496,34 +16596,34 @@ window.SITE_DATA = {
   }
  ],
  "cumulative": {
-  "races_reviewed": 58,
+  "races_reviewed": 59,
   "top1_hits_live": 11,
-  "winner_in_top3_live": 33,
-  "winner_in_top5_live": 40,
+  "winner_in_top3_live": 34,
+  "winner_in_top5_live": 41,
   "winner_groups": {
-   "confidence3": 33,
+   "confidence3": 34,
    "longshot2": 7,
    "watch": 0,
    "outside": 18
   },
   "longshot_measurement": {
-   "longshot_total": 116,
+   "longshot_total": 118,
    "longshot_top3": 35,
    "longshot_top4": 45,
    "longshot_wins": 8,
-   "confidence3_total": 174,
-   "confidence3_top3": 84,
-   "longshot_top3_pct": 30.2,
-   "longshot_top4_pct": 38.8,
-   "confidence3_top3_pct": 48.3
+   "confidence3_total": 177,
+   "confidence3_top3": 86,
+   "longshot_top3_pct": 29.7,
+   "longshot_top4_pct": 38.1,
+   "confidence3_top3_pct": 48.6
   },
   "baselines": {
    "confidence3": 0.609,
    "top5": 0.7866
   },
-  "logloss_live_avg": 2.2186,
-  "logloss_market_avg": 2.2186,
-  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 58 reviewed races: top1 WIN -34.9%, 3+2 list WIN -15.2%, 3+2 list PLA -11.4%. No edge claim before 200 reviewed races."
+  "logloss_live_avg": 2.212,
+  "logloss_market_avg": 2.212,
+  "paper_roi_note": "Paper only ($10 units, official dividends); ROI requires T-3 decision odds and official dividends. After 59 reviewed races: top1 WIN -36.0%, 3+2 list WIN -14.7%, 3+2 list PLA -11.8%. No edge claim before 200 reviewed races."
  },
  "structural_conclusion": {
   "conclusion": "結構檢視（2026-12-29 跑馬地9場，累計49場）：今日三甲主力6/9、3+2 7/9（基線60.9%/78.7%），累計三甲主力29/49、3+2 34/49；冷門備選入三甲率累計28/98（28.6%），三甲主力71/147（48.3%）；基本面改善z=-3.812（N=3、修正門檻2.394），係支持現行市場主導方法嘅證據，唔加權、唔改3+2定義；強落飛0匹未可測，尾段落飛16.5勝對預期14.530勝（n=137）只記錄。R8臨場版遲發（margin -90秒）已披露，下一賽日提早預算。深檢視喺200場或20個賽日先做；改方向要達門檻加用戶批准。",
