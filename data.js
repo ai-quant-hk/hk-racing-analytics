@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "香港賽馬量化分析系統",
  "site_subtitle": "HK Racing Analytics",
- "updated_at": "2027-01-01 18:07 HKT",
+ "updated_at": "2027-01-02 08:30 HKT",
  "framework_version": "hkjc-racing-v1.2",
  "honesty": "紙上分析工具，唔登入投注戶口、唔落注、唔保證盈利。回測顯示跟市場揀馬長遠紙上仍蝕約18%（派彩扣減所致）；工具價值係紀律、量度同覆盤，唔係預測優勢。所有金額如有顯示均為紙上假設，除非用戶報告實際投注。",
  "next_meeting": {
@@ -9,11 +9,50 @@ window.SITE_DATA = {
   "weekday": "星期三",
   "venue": "HV",
   "venue_zh": "跑馬地",
-  "course": "",
+  "course": "B 賽道（向後移欄）",
   "status": "awaiting_preliminary",
-  "races": [],
-  "races_count": 0,
-  "first_race_expected_hkt": null
+  "races": [
+   {
+    "race_no": 1,
+    "start_time_hkt": "18:40"
+   },
+   {
+    "race_no": 2,
+    "start_time_hkt": "19:10"
+   },
+   {
+    "race_no": 3,
+    "start_time_hkt": "19:40"
+   },
+   {
+    "race_no": 4,
+    "start_time_hkt": "20:10"
+   },
+   {
+    "race_no": 5,
+    "start_time_hkt": "20:40"
+   },
+   {
+    "race_no": 6,
+    "start_time_hkt": "21:10"
+   },
+   {
+    "race_no": 7,
+    "start_time_hkt": "21:45"
+   },
+   {
+    "race_no": 8,
+    "start_time_hkt": "22:15"
+   },
+   {
+    "race_no": 9,
+    "start_time_hkt": "22:50"
+   }
+  ],
+  "races_count": 9,
+  "first_race_expected_hkt": "18:40",
+  "prelim_at": "2027-01-06 16:30 HKT 前後",
+  "monitor_from": "2027-01-06 17:52 HKT 起每 8 分鐘"
  },
  "calibration": {
   "backtest": {
